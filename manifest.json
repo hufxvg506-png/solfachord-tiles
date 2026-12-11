@@ -1,0 +1,1747 @@
+{
+  "version": "1.1.0",
+  "generatedAt": "2026-12-10T19:03:15+08:00",
+  "orthoScale": 2.36,
+  "baseLocal": "/img/cell_tiles/",
+  "baseCdn": "https://cdn.jsdelivr.net/gh/hufxvg506-png/solfachord-tiles@main/",
+  "vfx": {
+    "gasNoise": {
+      "file": "vfx/gas_noise_seamless.webp",
+      "w": 128,
+      "h": 128,
+      "bytes": 7164,
+      "sha256": "c37af2ee1d049a3eef33d8dd7283e493f623df6f87e103d441151dc2a106d465"
+    },
+    "gasWisp": {
+      "file": "vfx/gas_wisp_seamless.webp",
+      "w": 128,
+      "h": 128,
+      "bytes": 7274,
+      "sha256": "4b5ed93e00e4f6a1de12fe174c0e479487c6ed7d7f61a7b29a77d847f46173d3"
+    }
+  },
+  "items": [
+    {
+      "id": "abyss",
+      "name": "深渊断崖井壁",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "abyss",
+      "file": "static/abyss.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 9512,
+      "sha256": "d75d8308612f35a7f015f2d3c4c3ff6ae1e7d8da31a72da2e91193534e9d2493",
+      "tiers": {
+        "sd": {
+          "file": "static/abyss.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 9512,
+          "sha256": "d75d8308612f35a7f015f2d3c4c3ff6ae1e7d8da31a72da2e91193534e9d2493"
+        }
+      },
+      "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
+      "bbox3d": {
+        "xMin": -0.998,
+        "xMax": 0.998,
+        "yMin": -0.818,
+        "yMax": 0.8718,
+        "zMin": -0.0,
+        "zMax": 0.4653,
+        "centerMaxZ": 0.2872
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 5.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:深渊",
+        "terrain:裂隙"
+      ],
+      "sceneTags": [
+        "generic",
+        "hazard"
+      ],
+      "qaProfile": "abyss",
+      "glb": "glb/abyss.glb",
+      "glbBytes": 243564
+    },
+    {
+      "id": "cover",
+      "name": "三面受光装甲掩体",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/cover.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6430,
+      "sha256": "246f7f067a7b1e953f24f2cfe56b5fc67c7e9eb58af9c615a720c398967a5d9b",
+      "tiers": {
+        "sd": {
+          "file": "static/cover.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6430,
+          "sha256": "246f7f067a7b1e953f24f2cfe56b5fc67c7e9eb58af9c615a720c398967a5d9b"
+        }
+      },
+      "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
+      "bbox3d": {
+        "xMin": -0.998,
+        "xMax": 0.998,
+        "yMin": -0.81,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.804,
+        "centerMaxZ": 0.48
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 3.4,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:掩体",
+        "terrain:防爆墙"
+      ],
+      "sceneTags": [
+        "generic",
+        "tactical"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/cover.glb",
+      "glbBytes": 167532
+    },
+    {
+      "id": "elysium_camera_crane",
+      "name": "导播摇臂摄像机·特写机位",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_camera_crane.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 4954,
+      "sha256": "9880566760f73e7ddcccadadfd1a175f5db75f297592d9c0a882f80b8b1f3882",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_camera_crane.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 4954,
+          "sha256": "9880566760f73e7ddcccadadfd1a175f5db75f297592d9c0a882f80b8b1f3882"
+        }
+      },
+      "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.6954,
+        "centerMaxZ": 0.6779
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.8,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "prop:camera",
+        "district:极乐霓虹界"
+      ],
+      "sceneTags": [
+        "idol_show",
+        "concert",
+        "broadcast"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_camera_crane.glb",
+      "glbBytes": 123920
+    },
+    {
+      "id": "elysium_crowd_barrier",
+      "name": "前排铁马护栏与应援手幅海",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_crowd_barrier.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6592,
+      "sha256": "237e9c366c5a792e7c607ed620b067267df6a6c8d108ff4c70623c7fa51ddb3a",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_crowd_barrier.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6592,
+          "sha256": "237e9c366c5a792e7c607ed620b067267df6a6c8d108ff4c70623c7fa51ddb3a"
+        }
+      },
+      "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.547,
+        "centerMaxZ": 0.547
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.8,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:掩体",
+        "district:极乐霓虹界"
+      ],
+      "sceneTags": [
+        "idol_show",
+        "concert",
+        "frontline"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_crowd_barrier.glb",
+      "glbBytes": 117288
+    },
+    {
+      "id": "elysium_dome_center",
+      "name": "星穹巨蛋·主C聚光舞台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "dryice",
+      "file": "sprites/elysium_dome_center.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 25306,
+      "sha256": "ab3c9588575407773ad049020894ccfa9a2a7c755a73a46d51f886fdc5743ec7",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_dome_center.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 25306,
+          "sha256": "ab3c9588575407773ad049020894ccfa9a2a7c755a73a46d51f886fdc5743ec7"
+        }
+      },
+      "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.4986,
+        "centerMaxZ": 0.408
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 4.2,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:聚光灯",
+        "terrain:主舞台"
+      ],
+      "sceneTags": [
+        "dome",
+        "center_stage"
+      ],
+      "qaProfile": "flat",
+      "glb": "glb/elysium_dome_center.glb",
+      "glbBytes": 144368
+    },
+    {
+      "id": "elysium_drum_riser",
+      "name": "乐队鼓台·双层节奏高台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_drum_riser.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6652,
+      "sha256": "28e1230cf6c56abfd09bfd346c38f7f3c84e6426feb42d58f24cd4f733535354",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_drum_riser.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6652,
+          "sha256": "28e1230cf6c56abfd09bfd346c38f7f3c84e6426feb42d58f24cd4f733535354"
+        }
+      },
+      "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 1.0558,
+        "centerMaxZ": 1.0558
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0357,
+        "maxEmission": 3.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "elevation:高台",
+        "district:drum_riser"
+      ],
+      "sceneTags": [
+        "livehouse",
+        "band",
+        "stage"
+      ],
+      "qaProfile": "elevated",
+      "glb": "glb/elysium_drum_riser.glb",
+      "glbBytes": 100752
+    },
+    {
+      "id": "elysium_encore_beacon",
+      "name": "安可爆点·金粉聚光预告台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_encore_beacon.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6082,
+      "sha256": "2dbabc6c821b1897008a698fc83bc6bd077f27051e794690533397b1725a781c",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_encore_beacon.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6082,
+          "sha256": "2dbabc6c821b1897008a698fc83bc6bd077f27051e794690533397b1725a781c"
+        }
+      },
+      "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.6875,
+        "centerMaxZ": 0.289
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.037,
+        "maxEmission": 2.4,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "mod:countdown",
+        "countdown:drop",
+        "district:encore"
+      ],
+      "sceneTags": [
+        "dome",
+        "livehouse",
+        "stage",
+        "encore"
+      ],
+      "qaProfile": "flat",
+      "glb": "glb/elysium_encore_beacon.glb",
+      "glbBytes": 75828
+    },
+    {
+      "id": "elysium_idol_dressing",
+      "name": "星穹后台·镜灯化妆间",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "mist",
+      "file": "static/elysium_idol_dressing.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 7898,
+      "sha256": "0c1f301824f90c0753986c115cb51fce595b9ff9916c7d88b109f4a78f2bb81a",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_idol_dressing.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 7898,
+          "sha256": "0c1f301824f90c0753986c115cb51fce595b9ff9916c7d88b109f4a78f2bb81a"
+        }
+      },
+      "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.814,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.802,
+        "centerMaxZ": 0.462
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0321,
+        "maxEmission": 2.3,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:清域",
+        "district:backstage"
+      ],
+      "sceneTags": [
+        "dome",
+        "backstage",
+        "idol"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_idol_dressing.glb",
+      "glbBytes": 132104
+    },
+    {
+      "id": "elysium_idol_lift",
+      "name": "星形偶像升降独唱高台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "dryice",
+      "file": "sprites/elysium_idol_lift.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 23722,
+      "sha256": "18981032e89339d0993a1759968dfda5a5489b096ed66b543cfd4877f0177e77",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_idol_lift.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 23722,
+          "sha256": "18981032e89339d0993a1759968dfda5a5489b096ed66b543cfd4877f0177e77"
+        }
+      },
+      "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.597,
+        "centerMaxZ": 0.597
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.035,
+        "maxEmission": 3.6,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:高台",
+        "district:极乐霓虹界",
+        "stage:idol_lift"
+      ],
+      "sceneTags": [
+        "idol_show",
+        "concert",
+        "solo_stage"
+      ],
+      "qaProfile": "elevated",
+      "glb": "glb/elysium_idol_lift.glb",
+      "glbBytes": 92908
+    },
+    {
+      "id": "elysium_light_truss_gate",
+      "name": "应援激光门廊·星光登场道",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "dryice",
+      "file": "sprites/elysium_light_truss_gate.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 33686,
+      "sha256": "493d6c493bbf4e178d0b30cb014472564c49823e130663ed89b664878b451b25",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_light_truss_gate.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 33686,
+          "sha256": "493d6c493bbf4e178d0b30cb014472564c49823e130663ed89b664878b451b25"
+        }
+      },
+      "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.9928,
+        "centerMaxZ": 0.288
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0307,
+        "maxEmission": 3.8,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:聚光灯",
+        "mod:portal",
+        "district:极乐霓虹界"
+      ],
+      "sceneTags": [
+        "idol_show",
+        "concert",
+        "entrance"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_light_truss_gate.glb",
+      "glbBytes": 139264
+    },
+    {
+      "id": "elysium_livehouse_rehearsal",
+      "name": "Livehouse排练室·隔音木台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_livehouse_rehearsal.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6420,
+      "sha256": "aca3fab2120e3bac81d5fa17e504fd0a50f8327ae1eeee11067c25182cc248f1",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_livehouse_rehearsal.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6420,
+          "sha256": "aca3fab2120e3bac81d5fa17e504fd0a50f8327ae1eeee11067c25182cc248f1"
+        }
+      },
+      "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.66,
+        "centerMaxZ": 0.3328
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.8,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:平地",
+        "terrain:音浪混响",
+        "district:livehouse"
+      ],
+      "sceneTags": [
+        "livehouse",
+        "rehearsal",
+        "band"
+      ],
+      "qaProfile": "flat",
+      "glb": "glb/elysium_livehouse_rehearsal.glb",
+      "glbBytes": 123456
+    },
+    {
+      "id": "elysium_mirror_gate",
+      "name": "双机位切镜传送门",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "nebula",
+      "file": "sprites/elysium_mirror_gate.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 26104,
+      "sha256": "7f536ad05b224b944adf420bc40caadba5bf08ff6798868dce9c130ac0dff284",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_mirror_gate.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 26104,
+          "sha256": "7f536ad05b224b944adf420bc40caadba5bf08ff6798868dce9c130ac0dff284"
+        }
+      },
+      "sourceHash": "92d77f1b2d2228a457a362d91d52dcc555d4eedf3bfa4e6cf3cf4293ff2aebe3",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.817,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 1.0122,
+        "centerMaxZ": 0.286
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0329,
+        "maxEmission": 3.2,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "mod:portal",
+        "terrain:切镜门"
+      ],
+      "sceneTags": [
+        "street",
+        "live_pk"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_mirror_gate.glb",
+      "glbBytes": 88468
+    },
+    {
+      "id": "elysium_neon_crosswalk",
+      "name": "霓虹雨夜斑马线",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "mist",
+      "file": "static/elysium_neon_crosswalk.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 7448,
+      "sha256": "9d66f181a43088a53197c36864f12e72e144d07778ef0c3fad541aaeb91cd136",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_neon_crosswalk.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 7448,
+          "sha256": "9d66f181a43088a53197c36864f12e72e144d07778ef0c3fad541aaeb91cd136"
+        }
+      },
+      "sourceHash": "49e6f69cc1e33d8672951e89768862527a4516367b0e56f4caac83ee75e5df46",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.91,
+        "centerMaxZ": 0.2915
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:霓虹街",
+        "terrain:斑马线"
+      ],
+      "sceneTags": [
+        "street",
+        "neon_avenue"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/elysium_neon_crosswalk.glb",
+      "glbBytes": 87564
+    },
+    {
+      "id": "elysium_overload_floor",
+      "name": "爆音过载·霓虹碎裂舞台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "smoke",
+      "file": "sprites/elysium_overload_floor.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 40816,
+      "sha256": "752e2a582a5be0c53c8f5296e15b44cf5b5480e0e4723144a67b95466b88a0ba",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_overload_floor.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 40816,
+          "sha256": "752e2a582a5be0c53c8f5296e15b44cf5b5480e0e4723144a67b95466b88a0ba"
+        }
+      },
+      "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
+      "bbox3d": {
+        "xMin": -0.9261,
+        "xMax": 0.9337,
+        "yMin": -0.7482,
+        "yMax": 0.7408,
+        "zMin": 0.0,
+        "zMax": 0.534,
+        "centerMaxZ": 0.4332
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.04,
+        "maxEmission": 4.3041,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:过载光幕",
+        "fusion:音+霓虹"
+      ],
+      "sceneTags": [
+        "l4_undercity",
+        "overload",
+        "stage"
+      ],
+      "qaProfile": "bright_fx",
+      "glb": "glb/elysium_overload_floor.glb",
+      "glbBytes": 114612
+    },
+    {
+      "id": "elysium_pyro_cannon",
+      "name": "舞台冷焰火与彩带发射台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "smoke",
+      "file": "sprites/elysium_pyro_cannon.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 15132,
+      "sha256": "12602319f8eb03e1fde134da9c6a48eb522dac855d02eb474424f8f4c541c03b",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_pyro_cannon.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 15132,
+          "sha256": "12602319f8eb03e1fde134da9c6a48eb522dac855d02eb474424f8f4c541c03b"
+        }
+      },
+      "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.7848,
+        "centerMaxZ": 0.0
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.04,
+        "maxEmission": 4.9,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:燃烧",
+        "hazard:pyro",
+        "district:极乐霓虹界"
+      ],
+      "sceneTags": [
+        "idol_show",
+        "concert",
+        "pyro"
+      ],
+      "qaProfile": "bright_fx",
+      "glb": "glb/elysium_pyro_cannon.glb",
+      "glbBytes": 91856
+    },
+    {
+      "id": "elysium_rodin_alley",
+      "name": "L4罗丹酒吧·酸雨霓虹暗巷",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "mist",
+      "file": "sprites/elysium_rodin_alley.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 28030,
+      "sha256": "ba253dabd3e66060f027f210e30675fc43be0b862fb6ac16fc0787b693086e3a",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_rodin_alley.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 28030,
+          "sha256": "ba253dabd3e66060f027f210e30675fc43be0b862fb6ac16fc0787b693086e3a"
+        }
+      },
+      "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.806,
+        "yMax": 0.7923,
+        "zMin": 0.0,
+        "zMax": 0.6777,
+        "centerMaxZ": 0.6053
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 4.25,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:积水",
+        "district:l4_alley"
+      ],
+      "sceneTags": [
+        "l4_undercity",
+        "rodin_bar",
+        "street"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/elysium_rodin_alley.glb",
+      "glbBytes": 174820
+    },
+    {
+      "id": "elysium_runway",
+      "name": "巨蛋延伸T台·应援灯海",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_runway.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 7620,
+      "sha256": "40a515d2080d0489dcdd59597b900230f0174104a6b6e27e59cd65e9d13c99e3",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_runway.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 7620,
+          "sha256": "40a515d2080d0489dcdd59597b900230f0174104a6b6e27e59cd65e9d13c99e3"
+        }
+      },
+      "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.5255,
+        "centerMaxZ": 0.4675
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 3.2,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:T台",
+        "terrain:应援灯海"
+      ],
+      "sceneTags": [
+        "dome",
+        "runway"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/elysium_runway.glb",
+      "glbBytes": 198080
+    },
+    {
+      "id": "elysium_server_blockade",
+      "name": "算力封锁·全息机柜掩体",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "smoke",
+      "file": "static/elysium_server_blockade.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 8596,
+      "sha256": "09bcddbf38609dd82ab27f05fcf5bfb1be8b8f2a667f44a048422d91b3261bcf",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_server_blockade.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 8596,
+          "sha256": "09bcddbf38609dd82ab27f05fcf5bfb1be8b8f2a667f44a048422d91b3261bcf"
+        }
+      },
+      "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.856,
+        "centerMaxZ": 0.6624
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 4.2,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:掩体",
+        "district:blockade"
+      ],
+      "sceneTags": [
+        "l4_undercity",
+        "blockade",
+        "cyber"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_server_blockade.glb",
+      "glbBytes": 175292
+    },
+    {
+      "id": "elysium_skybridge",
+      "name": "L2全息广告天桥·悬浮滑道",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "nebula",
+      "file": "sprites/elysium_skybridge.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 26066,
+      "sha256": "c3683ef660fd6297ecce2c0f22e735c061a983a3254db4e0d4cf634f7ef57c0d",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_skybridge.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 26066,
+          "sha256": "c3683ef660fd6297ecce2c0f22e735c061a983a3254db4e0d4cf634f7ef57c0d"
+        }
+      },
+      "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.814,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.64,
+        "centerMaxZ": 0.3
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "mod:shift",
+        "elevation:高台",
+        "district:skybridge"
+      ],
+      "sceneTags": [
+        "l2_commercial",
+        "street",
+        "shift"
+      ],
+      "qaProfile": "elevated",
+      "glb": "glb/elysium_skybridge.glb",
+      "glbBytes": 82896
+    },
+    {
+      "id": "elysium_speaker_rig",
+      "name": "悬空音箱与主控灯架",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_speaker_rig.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 8252,
+      "sha256": "d2cdfc2eb7629c4ade5bea9a63dd076bf977193ce731fffe6d17f4f135ba7c4b",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_speaker_rig.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 8252,
+          "sha256": "d2cdfc2eb7629c4ade5bea9a63dd076bf977193ce731fffe6d17f4f135ba7c4b"
+        }
+      },
+      "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.94,
+        "centerMaxZ": 0.3145
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 3.4,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:主控灯架",
+        "prop:音箱塔"
+      ],
+      "sceneTags": [
+        "dome",
+        "livehouse"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_speaker_rig.glb",
+      "glbBytes": 141744
+    },
+    {
+      "id": "elysium_stage",
+      "name": "极乐霓虹全息EQ舞台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "dryice",
+      "file": "static/elysium_stage.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 10572,
+      "sha256": "172fc6f7f3cf1bc89f69704a4663f64d2d070a6d821c769fdd7ea54513220fcc",
+      "tiers": {
+        "sd": {
+          "file": "static/elysium_stage.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 10572,
+          "sha256": "172fc6f7f3cf1bc89f69704a4663f64d2d070a6d821c769fdd7ea54513220fcc"
+        }
+      },
+      "sourceHash": "6a3c03d9c8c7d0e1a0bfa6dc697cf701a28cb27175cbbb1b5fc2ce27a653a1f1",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.92,
+        "centerMaxZ": 0.0
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 3.1,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "district",
+        "stage",
+        "landmark"
+      ],
+      "sceneTags": [
+        "elysium",
+        "neon",
+        "stage",
+        "eq"
+      ],
+      "seamlessX": false,
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_stage.glb",
+      "glbBytes": 166200
+    },
+    {
+      "id": "elysium_stream_pod",
+      "name": "全息连麦直播舱",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "nebula",
+      "file": "sprites/elysium_stream_pod.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 32402,
+      "sha256": "3f4c7a29c8434ffdc279fc8c2e3752c0a07af9a153f21db49465be5432dac60b",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_stream_pod.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 32402,
+          "sha256": "3f4c7a29c8434ffdc279fc8c2e3752c0a07af9a153f21db49465be5432dac60b"
+        }
+      },
+      "sourceHash": "49e6f69cc1e33d8672951e89768862527a4516367b0e56f4caac83ee75e5df46",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.816,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 1.0272,
+        "centerMaxZ": 0.554
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 1.95,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:直播舱",
+        "prop:全息台"
+      ],
+      "sceneTags": [
+        "street",
+        "live_pk"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_stream_pod.glb",
+      "glbBytes": 108232
+    },
+    {
+      "id": "elysium_vinyl_vault",
+      "name": "L4地下黑胶工坊·声波调律台",
+      "category": "district",
+      "district": "极乐霓虹界",
+      "mode": "sprite",
+      "frames": 6,
+      "gasPreset": "dryice",
+      "file": "sprites/elysium_vinyl_vault.webp",
+      "w": 1536,
+      "h": 256,
+      "bytes": 32102,
+      "sha256": "adba4fcdaa785d17d13dae898f59c539d6051dcf3c1ecd09ad0be5f56308a4fa",
+      "tiers": {
+        "sd": {
+          "file": "sprites/elysium_vinyl_vault.webp",
+          "w": 1536,
+          "h": 256,
+          "bytes": 32102,
+          "sha256": "adba4fcdaa785d17d13dae898f59c539d6051dcf3c1ecd09ad0be5f56308a4fa"
+        }
+      },
+      "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.814,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.6306,
+        "centerMaxZ": 0.4843
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 4.5464,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "prop:control",
+        "terrain:音浪混响",
+        "district:vinyl_vault"
+      ],
+      "sceneTags": [
+        "l4_undercity",
+        "livehouse",
+        "dj_console"
+      ],
+      "qaProfile": "tall_edge",
+      "glb": "glb/elysium_vinyl_vault.glb",
+      "glbBytes": 145112
+    },
+    {
+      "id": "highground",
+      "name": "高台液压升降台",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/highground.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 6308,
+      "sha256": "6b351e5195116c38dcef811b5078434f53c472f2cede5afeb5ed5f850fbb450d",
+      "tiers": {
+        "sd": {
+          "file": "static/highground.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 6308,
+          "sha256": "6b351e5195116c38dcef811b5078434f53c472f2cede5afeb5ed5f850fbb450d"
+        }
+      },
+      "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
+      "bbox3d": {
+        "xMin": -0.998,
+        "xMax": 0.998,
+        "yMin": -0.814,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.631,
+        "centerMaxZ": 0.43
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0498,
+        "maxEmission": 3.4,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:高台",
+        "terrain:高地"
+      ],
+      "sceneTags": [
+        "generic",
+        "tactical"
+      ],
+      "qaProfile": "elevated",
+      "glb": "glb/highground.glb",
+      "glbBytes": 143124
+    },
+    {
+      "id": "ice",
+      "name": "多面体冰面结晶",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "mist",
+      "file": "static/ice.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 9620,
+      "sha256": "2d4450457ae3ee53e4fbbbcb2a2377a81626a748bf1dd0577bdea83b9df336ac",
+      "tiers": {
+        "sd": {
+          "file": "static/ice.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 9620,
+          "sha256": "2d4450457ae3ee53e4fbbbcb2a2377a81626a748bf1dd0577bdea83b9df336ac"
+        }
+      },
+      "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
+      "bbox3d": {
+        "xMin": -1.002,
+        "xMax": 1.002,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.8902,
+        "centerMaxZ": 0.281
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 2.5,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:冰面",
+        "terrain:霜冻"
+      ],
+      "sceneTags": [
+        "generic",
+        "glacial",
+        "hazard"
+      ],
+      "seamlessX": true,
+      "qaProfile": "bright_fx",
+      "glb": "glb/ice.glb",
+      "glbBytes": 190116
+    },
+    {
+      "id": "lava",
+      "name": "熔岩燃烧",
+      "category": "fluid",
+      "district": "",
+      "mode": "sprite",
+      "frames": 4,
+      "gasPreset": "smoke",
+      "file": "sprites/lava.webp",
+      "w": 1024,
+      "h": 256,
+      "bytes": 42212,
+      "sha256": "9cd750ce521b306a86fedfeb40d14edeec6213651178157705b776ef5b475c77",
+      "tiers": {
+        "sd": {
+          "file": "sprites/lava.webp",
+          "w": 1024,
+          "h": 256,
+          "bytes": 42212,
+          "sha256": "9cd750ce521b306a86fedfeb40d14edeec6213651178157705b776ef5b475c77"
+        }
+      },
+      "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.3299,
+        "centerMaxZ": 0.3137
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0293,
+        "maxEmission": 4.65,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain",
+        "fluid",
+        "hazard"
+      ],
+      "sceneTags": [
+        "lava",
+        "magma",
+        "volcanic",
+        "seamless"
+      ],
+      "seamlessX": true,
+      "qaProfile": "bright_fx",
+      "glb": "glb/lava.glb",
+      "glbBytes": 135376
+    },
+    {
+      "id": "noise",
+      "name": "噪域紫裂",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "abyss",
+      "file": "static/noise.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 11956,
+      "sha256": "464037793e3ecd6134ce1e3dec75eb0f0550b0479cb3af712e01275d26db474d",
+      "tiers": {
+        "sd": {
+          "file": "static/noise.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 11956,
+          "sha256": "464037793e3ecd6134ce1e3dec75eb0f0550b0479cb3af712e01275d26db474d"
+        }
+      },
+      "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
+      "bbox3d": {
+        "xMin": -0.9887,
+        "xMax": 0.988,
+        "yMin": -0.7908,
+        "yMax": 0.8229,
+        "zMin": -0.0001,
+        "zMax": 0.8678,
+        "centerMaxZ": 0.2754
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 5.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:噪域",
+        "terrain:污染"
+      ],
+      "sceneTags": [
+        "generic",
+        "dissonance",
+        "hazard"
+      ],
+      "qaProfile": "bright_fx",
+      "glb": "glb/noise.glb",
+      "glbBytes": 154672
+    },
+    {
+      "id": "plain",
+      "name": "平地基座",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/plain.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 4810,
+      "sha256": "94913adec25c64db63a774ed54065870b8f93c75cd350489ccb2c7c54a7d569b",
+      "tiers": {
+        "sd": {
+          "file": "static/plain.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 4810,
+          "sha256": "94913adec25c64db63a774ed54065870b8f93c75cd350489ccb2c7c54a7d569b"
+        }
+      },
+      "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
+      "bbox3d": {
+        "xMin": -1.002,
+        "xMax": 1.002,
+        "yMin": -0.81,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.3126,
+        "centerMaxZ": 0.3036
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0417,
+        "maxEmission": 3.2,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:平地",
+        "terrain:默认"
+      ],
+      "sceneTags": [
+        "generic",
+        "outdoor",
+        "indoor"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/plain.glb",
+      "glbBytes": 101396
+    },
+    {
+      "id": "portal",
+      "name": "传送门星云基座",
+      "category": "mechanism",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "nebula",
+      "file": "static/portal.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 8066,
+      "sha256": "9af2a8d2359db462db023cdb6923a941238535bb578ac282dfe08857c8b6abfe",
+      "tiers": {
+        "sd": {
+          "file": "static/portal.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 8066,
+          "sha256": "9af2a8d2359db462db023cdb6923a941238535bb578ac282dfe08857c8b6abfe"
+        }
+      },
+      "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 1.0517,
+        "centerMaxZ": 0.5113
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 3.2,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "mechanism",
+        "portal",
+        "teleport"
+      ],
+      "sceneTags": [
+        "portal",
+        "arcane",
+        "gate",
+        "css_vfx_hollow"
+      ],
+      "seamlessX": false,
+      "qaProfile": "tall_edge",
+      "glb": "glb/portal.glb",
+      "glbBytes": 123160
+    },
+    {
+      "id": "prop_turret",
+      "name": "通用调音/炮台机关",
+      "category": "mechanism",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/prop_turret.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 5414,
+      "sha256": "d75470b0b75ef289931f133532dc0ba37a05955beea2875cab70605610d28e99",
+      "tiers": {
+        "sd": {
+          "file": "static/prop_turret.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 5414,
+          "sha256": "d75470b0b75ef289931f133532dc0ba37a05955beea2875cab70605610d28e99"
+        }
+      },
+      "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.801,
+        "centerMaxZ": 0.5755
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 4.2,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "mechanism",
+        "prop",
+        "turret"
+      ],
+      "sceneTags": [
+        "turret",
+        "tactical",
+        "tech",
+        "device"
+      ],
+      "seamlessX": false,
+      "qaProfile": "flat",
+      "glb": "glb/prop_turret.glb",
+      "glbBytes": 120468
+    },
+    {
+      "id": "pure",
+      "name": "清域金阵",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/pure.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 9776,
+      "sha256": "42b67585159ab01dc1c76580e0a296d072e9a621c3f364b31fe3b6fd9285c5db",
+      "tiers": {
+        "sd": {
+          "file": "static/pure.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 9776,
+          "sha256": "42b67585159ab01dc1c76580e0a296d072e9a621c3f364b31fe3b6fd9285c5db"
+        }
+      },
+      "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
+      "bbox3d": {
+        "xMin": -0.998,
+        "xMax": 0.998,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.7896,
+        "centerMaxZ": 0.2935
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0079,
+        "maxEmission": 3.6,
+        "lowAlbedoCount": 1
+      },
+      "roles": [
+        "terrain:清域",
+        "terrain:圣地"
+      ],
+      "sceneTags": [
+        "generic",
+        "harmonic",
+        "sanctuary"
+      ],
+      "qaProfile": "flat",
+      "glb": "glb/pure.glb",
+      "glbBytes": 289540
+    },
+    {
+      "id": "rubble",
+      "name": "碎石障碍",
+      "category": "terrain",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "smoke",
+      "file": "static/rubble.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 8382,
+      "sha256": "143ddd3337ebfabd1296d1cd990aa490ae1974480f653ea0e47e53a3f2663964",
+      "tiers": {
+        "sd": {
+          "file": "static/rubble.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 8382,
+          "sha256": "143ddd3337ebfabd1296d1cd990aa490ae1974480f653ea0e47e53a3f2663964"
+        }
+      },
+      "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
+      "bbox3d": {
+        "xMin": -0.9968,
+        "xMax": 0.9961,
+        "yMin": -0.8174,
+        "yMax": 0.8108,
+        "zMin": -0.0,
+        "zMax": 0.5931,
+        "centerMaxZ": 0.3025
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.028,
+        "maxEmission": 0.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain:碎石",
+        "terrain:废墟"
+      ],
+      "sceneTags": [
+        "generic",
+        "ruins",
+        "tactical"
+      ],
+      "qaProfile": "flat",
+      "glb": "glb/rubble.glb",
+      "glbBytes": 234260
+    },
+    {
+      "id": "shift",
+      "name": "滑移输送带",
+      "category": "mechanism",
+      "district": "",
+      "mode": "static",
+      "frames": 1,
+      "gasPreset": "",
+      "file": "static/shift.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 9378,
+      "sha256": "73cb36a0dee8aabe2fb0d142232e8601b72e4679eba77718408ffe1f92e5b7ff",
+      "tiers": {
+        "sd": {
+          "file": "static/shift.webp",
+          "w": 256,
+          "h": 256,
+          "bytes": 9378,
+          "sha256": "73cb36a0dee8aabe2fb0d142232e8601b72e4679eba77718408ffe1f92e5b7ff"
+        }
+      },
+      "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.817,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.405,
+        "centerMaxZ": 0.309
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0355,
+        "maxEmission": 3.0,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "mechanism",
+        "conveyor",
+        "movement"
+      ],
+      "sceneTags": [
+        "shift",
+        "conveyor",
+        "industrial",
+        "seamless"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/shift.glb",
+      "glbBytes": 194728
+    },
+    {
+      "id": "water",
+      "name": "水域潮汐",
+      "category": "fluid",
+      "district": "",
+      "mode": "sprite",
+      "frames": 6,
+      "gasPreset": "mist",
+      "file": "sprites/water.webp",
+      "w": 1536,
+      "h": 256,
+      "bytes": 45096,
+      "sha256": "c170cc4f37f081be1218cd78afa212afd1d1cd96532223fe8a92ee8c3addbf80",
+      "tiers": {
+        "sd": {
+          "file": "sprites/water.webp",
+          "w": 1536,
+          "h": 256,
+          "bytes": 45096,
+          "sha256": "c170cc4f37f081be1218cd78afa212afd1d1cd96532223fe8a92ee8c3addbf80"
+        }
+      },
+      "sourceHash": "6a3c03d9c8c7d0e1a0bfa6dc697cf701a28cb27175cbbb1b5fc2ce27a653a1f1",
+      "bbox3d": {
+        "xMin": -1.0,
+        "xMax": 1.0,
+        "yMin": -0.8,
+        "yMax": 0.8,
+        "zMin": 0.0,
+        "zMax": 0.3048,
+        "centerMaxZ": 0.3033
+      },
+      "matStats": {
+        "minDarkAlbedo": 0.0446,
+        "maxEmission": 0.36,
+        "lowAlbedoCount": 0
+      },
+      "roles": [
+        "terrain",
+        "fluid",
+        "hazard"
+      ],
+      "sceneTags": [
+        "water",
+        "river",
+        "tide",
+        "seamless"
+      ],
+      "seamlessX": true,
+      "qaProfile": "flat",
+      "glb": "glb/water.glb",
+      "glbBytes": 50000
+    }
+  ]
+}
