@@ -1,0 +1,32 @@
+{
+  "id": "pierce_beam",
+  "name": "双重电磁脉冲贯穿炮",
+  "description": "双重电磁加速环 + 立体脉冲光束贯穿",
+  "batch": "B2",
+  "sheet": "pierce_beam_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 24,
+  "durationMs": 1250,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "bytes": 89992,
+  "kb": 87.88,
+  "quality": 76,
+  "palette": [
+    "#3CE8FF",
+    "#E6FFFF",
+    "#7D5CFF",
+    "#F5D470"
+  ],
+  "composition": "lower_rail_and_outer_arc",
+  "alphaVerified": true,
+  "transparentRatio": 0.8828,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 3.19,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "domain_overwrite",
+  "name": "领域展开·四边结界晶柱",
+  "batch": "B3",
+  "sheetFile": "domain_overwrite_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 174470,
+  "webpQuality": 80,
+  "durationMs": 1000,
+  "safeCenterPct": 60,
+  "blend": "source-over",
+  "palette": [
+    "#A855F7",
+    "#22D3EE",
+    "#FDE047",
+    "#E0E7FF"
+  ],
+  "description": "四边贴缘结界晶柱升起 + 顶底相位光幕，中心 60% 全透明",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 3.23
+}

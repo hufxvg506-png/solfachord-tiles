@@ -1,0 +1,32 @@
+{
+  "id": "gravity_vortex",
+  "name": "黑洞吸积盘引力漩涡",
+  "description": "黑洞吸积盘扭曲光环 + 紫黑引力尘埃螺旋向心吸拉",
+  "batch": "B2",
+  "sheet": "gravity_vortex_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 24,
+  "durationMs": 1250,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "bytes": 150430,
+  "kb": 146.9,
+  "quality": 76,
+  "palette": [
+    "#6A2FD9",
+    "#D94BF5",
+    "#FF9E44",
+    "#EAD6FF"
+  ],
+  "composition": "25deg_oblique_ground_vortex",
+  "alphaVerified": true,
+  "transparentRatio": 0.8529,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 3.26,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

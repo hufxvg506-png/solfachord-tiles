@@ -1,0 +1,30 @@
+{
+  "id": "pk_dirt_nuke",
+  "name": "极乐黑料故障核爆",
+  "batch": "B3",
+  "sheetFile": "pk_dirt_nuke_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 174556,
+  "webpQuality": 80,
+  "durationMs": 1200,
+  "safeCenterPct": 40,
+  "blend": "source-over",
+  "palette": [
+    "#FF1744",
+    "#FF9100",
+    "#D500F9",
+    "#FFEA00"
+  ],
+  "description": "霓虹故障警示核爆云 + 猩红数据碎片沿底侧升腾",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 3.17
+}

@@ -1,0 +1,30 @@
+{
+  "id": "band_icebreak_encore",
+  "name": "破冰安可·鎏金桁架音晶",
+  "batch": "B3",
+  "sheetFile": "band_icebreak_encore_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 134330,
+  "webpQuality": 74,
+  "durationMs": 1400,
+  "safeCenterPct": 40,
+  "blend": "source-over",
+  "palette": [
+    "#FFD166",
+    "#00F5D4",
+    "#FF4D8D",
+    "#FFF8E7"
+  ],
+  "description": "Livehouse 鎏金舞台桁架聚光齐亮 + 全息音符晶体环爆",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 3.12
+}

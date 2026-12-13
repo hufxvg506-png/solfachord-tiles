@@ -1,0 +1,30 @@
+{
+  "id": "board_ultimate",
+  "name": "通用终结技·破屏能量框",
+  "batch": "B3",
+  "sheetFile": "board_ultimate_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 189472,
+  "webpQuality": 36,
+  "durationMs": 1200,
+  "safeCenterPct": 40,
+  "blend": "source-over",
+  "palette": [
+    "#FFE066",
+    "#FF3B5C",
+    "#38BDF8",
+    "#FFFFFF"
+  ],
+  "description": "破屏能量边框裂解 + 四角高能八面体晶体汇聚爆发",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 5.5
+}

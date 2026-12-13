@@ -1,0 +1,32 @@
+{
+  "id": "orbital_barrage",
+  "name": "天顶陨石轨道弹幕",
+  "description": "天顶陨石轨道弹幕立体尾焰斜砸 + 环形尘暴",
+  "batch": "B2",
+  "sheet": "orbital_barrage_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 24,
+  "durationMs": 1250,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "bytes": 113312,
+  "kb": 110.66,
+  "quality": 76,
+  "palette": [
+    "#FF6B2B",
+    "#FFD166",
+    "#FFF6D6",
+    "#C42B1C"
+  ],
+  "composition": "25deg_oblique_barrage_corridor",
+  "alphaVerified": true,
+  "transparentRatio": 0.9008,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 3.26,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

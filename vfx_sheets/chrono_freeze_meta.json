@@ -1,0 +1,32 @@
+{
+  "id": "chrono_freeze",
+  "name": "鎏金怀表时停逆转",
+  "description": "透明鎏金怀表齿轮组四角咬合定格 + 蓝金时钟指针逆转",
+  "batch": "B2",
+  "sheet": "chrono_freeze_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 24,
+  "durationMs": 1250,
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "sheetWidth": 1152,
+  "sheetHeight": 960,
+  "bytes": 181796,
+  "kb": 177.54,
+  "quality": 64,
+  "palette": [
+    "#F2C86B",
+    "#4CD8FF",
+    "#2B7BE8",
+    "#FFF4CC"
+  ],
+  "composition": "four_corner_surround_ortho",
+  "alphaVerified": true,
+  "transparentRatio": 0.6536,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 3.71,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

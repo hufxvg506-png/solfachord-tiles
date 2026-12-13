@@ -1,0 +1,19 @@
+{
+  "id": "sword_of_light",
+  "name": "光之剑 · 超新星轨道炮",
+  "batch": "B1",
+  "sheet": "sword_of_light_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 320,
+  "frameHeight": 180,
+  "sheetWidth": 1920,
+  "sheetHeight": 900,
+  "sheetBytes": 67926,
+  "hasAlpha": true,
+  "safeZoneCenter40Pct": true,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp",
+  "renderSeconds": 8.58
+}

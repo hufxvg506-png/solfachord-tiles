@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "generatedAt": "2026-12-10T19:03:15+08:00",
+  "version": "1.2.0",
+  "generatedAt": "2026-12-13T21:11:39.509986+00:00",
   "orthoScale": 2.36,
   "baseLocal": "/img/cell_tiles/",
-  "baseCdn": "https://cdn.jsdelivr.net/gh/hufxvg506-png/solfachord-tiles@main/",
+  "baseCdn": "https://cdn.jsdelivr.net/gh/hufxvg506-png/solfachord-assets@main/cell_tiles/",
   "vfx": {
     "gasNoise": {
       "file": "vfx/gas_noise_seamless.webp",
@@ -41,6 +41,14 @@
           "h": 256,
           "bytes": 9512,
           "sha256": "d75d8308612f35a7f015f2d3c4c3ff6ae1e7d8da31a72da2e91193534e9d2493"
+        },
+        "hd": {
+          "file": "hd/static/abyss.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 15662,
+          "quality": 84,
+          "sha256": "2887610c87b7833b3cbc362a673fbed9d73eb0a9102211d8d4be6ed6a6eafa6d"
         }
       },
       "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
@@ -68,7 +76,15 @@
       ],
       "qaProfile": "abyss",
       "glb": "glb/abyss.glb",
-      "glbBytes": 243564
+      "glbBytes": 243564,
+      "hdStatic": {
+        "file": "hd/static/abyss.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 15662,
+        "quality": 84,
+        "sha256": "2887610c87b7833b3cbc362a673fbed9d73eb0a9102211d8d4be6ed6a6eafa6d"
+      }
     },
     {
       "id": "cover",
@@ -90,6 +106,14 @@
           "h": 256,
           "bytes": 6430,
           "sha256": "246f7f067a7b1e953f24f2cfe56b5fc67c7e9eb58af9c615a720c398967a5d9b"
+        },
+        "hd": {
+          "file": "hd/static/cover.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 11824,
+          "quality": 84,
+          "sha256": "7beae6ac9c19ad61e2f6c23998fd641257ddeb4d24c607b5e9ce4c2c1ce8f9e8"
         }
       },
       "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
@@ -117,7 +141,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/cover.glb",
-      "glbBytes": 167532
+      "glbBytes": 167532,
+      "hdStatic": {
+        "file": "hd/static/cover.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 11824,
+        "quality": 84,
+        "sha256": "7beae6ac9c19ad61e2f6c23998fd641257ddeb4d24c607b5e9ce4c2c1ce8f9e8"
+      }
     },
     {
       "id": "elysium_camera_crane",
@@ -139,6 +171,14 @@
           "h": 256,
           "bytes": 4954,
           "sha256": "9880566760f73e7ddcccadadfd1a175f5db75f297592d9c0a882f80b8b1f3882"
+        },
+        "hd": {
+          "file": "hd/static/elysium_camera_crane.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 10630,
+          "quality": 84,
+          "sha256": "9d515d5f24b8656e406535bfa31d59c4d55714de2294da3a0cf27cdafa5df2ae"
         }
       },
       "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
@@ -167,7 +207,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_camera_crane.glb",
-      "glbBytes": 123920
+      "glbBytes": 123920,
+      "hdStatic": {
+        "file": "hd/static/elysium_camera_crane.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 10630,
+        "quality": 84,
+        "sha256": "9d515d5f24b8656e406535bfa31d59c4d55714de2294da3a0cf27cdafa5df2ae"
+      }
     },
     {
       "id": "elysium_crowd_barrier",
@@ -189,6 +237,14 @@
           "h": 256,
           "bytes": 6592,
           "sha256": "237e9c366c5a792e7c607ed620b067267df6a6c8d108ff4c70623c7fa51ddb3a"
+        },
+        "hd": {
+          "file": "hd/static/elysium_crowd_barrier.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 11764,
+          "quality": 84,
+          "sha256": "86168fd0599550ed182eceeba7903d093bdd6ef5b3e9ceecfb580f3c1511343a"
         }
       },
       "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
@@ -217,7 +273,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_crowd_barrier.glb",
-      "glbBytes": 117288
+      "glbBytes": 117288,
+      "hdStatic": {
+        "file": "hd/static/elysium_crowd_barrier.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 11764,
+        "quality": 84,
+        "sha256": "86168fd0599550ed182eceeba7903d093bdd6ef5b3e9ceecfb580f3c1511343a"
+      }
     },
     {
       "id": "elysium_dome_center",
@@ -239,6 +303,24 @@
           "h": 256,
           "bytes": 25306,
           "sha256": "ab3c9588575407773ad049020894ccfa9a2a7c755a73a46d51f886fdc5743ec7"
+        },
+        "hd": {
+          "file": "hd/static/elysium_dome_center.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 16808,
+          "quality": 84,
+          "sha256": "d5b5faf3b9c0aaffd19f7f22e4a1716558ba90245ca56f6bc7874b59e156ed93"
+        },
+        "anim": {
+          "file": "anim/elysium_dome_center.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 60636,
+          "quality": 76,
+          "sha256": "7219caadb94394555c5bc33de448e7a730fdccb6e679cd865fa08ce51192c729"
         }
       },
       "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
@@ -266,7 +348,25 @@
       ],
       "qaProfile": "flat",
       "glb": "glb/elysium_dome_center.glb",
-      "glbBytes": 144368
+      "glbBytes": 144368,
+      "hdStatic": {
+        "file": "hd/static/elysium_dome_center.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 16808,
+        "quality": 84,
+        "sha256": "d5b5faf3b9c0aaffd19f7f22e4a1716558ba90245ca56f6bc7874b59e156ed93"
+      },
+      "anim": {
+        "file": "anim/elysium_dome_center.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 60636,
+        "quality": 76,
+        "sha256": "7219caadb94394555c5bc33de448e7a730fdccb6e679cd865fa08ce51192c729"
+      }
     },
     {
       "id": "elysium_drum_riser",
@@ -288,6 +388,14 @@
           "h": 256,
           "bytes": 6652,
           "sha256": "28e1230cf6c56abfd09bfd346c38f7f3c84e6426feb42d58f24cd4f733535354"
+        },
+        "hd": {
+          "file": "hd/static/elysium_drum_riser.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 12480,
+          "quality": 84,
+          "sha256": "aff7cc3af40397c1b0a539fd7517c4291831be97d844e3841535cf255a3eaec9"
         }
       },
       "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
@@ -316,7 +424,15 @@
       ],
       "qaProfile": "elevated",
       "glb": "glb/elysium_drum_riser.glb",
-      "glbBytes": 100752
+      "glbBytes": 100752,
+      "hdStatic": {
+        "file": "hd/static/elysium_drum_riser.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 12480,
+        "quality": 84,
+        "sha256": "aff7cc3af40397c1b0a539fd7517c4291831be97d844e3841535cf255a3eaec9"
+      }
     },
     {
       "id": "elysium_encore_beacon",
@@ -338,6 +454,14 @@
           "h": 256,
           "bytes": 6082,
           "sha256": "2dbabc6c821b1897008a698fc83bc6bd077f27051e794690533397b1725a781c"
+        },
+        "hd": {
+          "file": "hd/static/elysium_encore_beacon.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 12676,
+          "quality": 84,
+          "sha256": "601f0ca0072b9b0f72805c24a3a56d0d4ac867bf40bb585d210a61fac63db78e"
         }
       },
       "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
@@ -368,7 +492,15 @@
       ],
       "qaProfile": "flat",
       "glb": "glb/elysium_encore_beacon.glb",
-      "glbBytes": 75828
+      "glbBytes": 75828,
+      "hdStatic": {
+        "file": "hd/static/elysium_encore_beacon.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 12676,
+        "quality": 84,
+        "sha256": "601f0ca0072b9b0f72805c24a3a56d0d4ac867bf40bb585d210a61fac63db78e"
+      }
     },
     {
       "id": "elysium_idol_dressing",
@@ -390,6 +522,14 @@
           "h": 256,
           "bytes": 7898,
           "sha256": "0c1f301824f90c0753986c115cb51fce595b9ff9916c7d88b109f4a78f2bb81a"
+        },
+        "hd": {
+          "file": "hd/static/elysium_idol_dressing.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 12568,
+          "quality": 84,
+          "sha256": "c1246086b60ec744930d26d0956150a3465659e0ebdabf845820f41c7bc50bbb"
         }
       },
       "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
@@ -418,7 +558,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_idol_dressing.glb",
-      "glbBytes": 132104
+      "glbBytes": 132104,
+      "hdStatic": {
+        "file": "hd/static/elysium_idol_dressing.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 12568,
+        "quality": 84,
+        "sha256": "c1246086b60ec744930d26d0956150a3465659e0ebdabf845820f41c7bc50bbb"
+      }
     },
     {
       "id": "elysium_idol_lift",
@@ -440,6 +588,24 @@
           "h": 256,
           "bytes": 23722,
           "sha256": "18981032e89339d0993a1759968dfda5a5489b096ed66b543cfd4877f0177e77"
+        },
+        "hd": {
+          "file": "hd/static/elysium_idol_lift.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 14312,
+          "quality": 84,
+          "sha256": "3f8f9d795037626d09e0bc33531246482cb49c5c81055eb1c719594c9d65aa1e"
+        },
+        "anim": {
+          "file": "anim/elysium_idol_lift.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 50400,
+          "quality": 76,
+          "sha256": "c9716628d93869dcb033d3d31e96edc370524357f5ed0096d73ca6bb12a0021f"
         }
       },
       "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
@@ -469,7 +635,25 @@
       ],
       "qaProfile": "elevated",
       "glb": "glb/elysium_idol_lift.glb",
-      "glbBytes": 92908
+      "glbBytes": 92908,
+      "hdStatic": {
+        "file": "hd/static/elysium_idol_lift.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 14312,
+        "quality": 84,
+        "sha256": "3f8f9d795037626d09e0bc33531246482cb49c5c81055eb1c719594c9d65aa1e"
+      },
+      "anim": {
+        "file": "anim/elysium_idol_lift.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 50400,
+        "quality": 76,
+        "sha256": "c9716628d93869dcb033d3d31e96edc370524357f5ed0096d73ca6bb12a0021f"
+      }
     },
     {
       "id": "elysium_light_truss_gate",
@@ -491,6 +675,24 @@
           "h": 256,
           "bytes": 33686,
           "sha256": "493d6c493bbf4e178d0b30cb014472564c49823e130663ed89b664878b451b25"
+        },
+        "hd": {
+          "file": "hd/static/elysium_light_truss_gate.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 18284,
+          "quality": 84,
+          "sha256": "6a6d59dce59048d680c0305f3691a84c29ee6d22c3b7cfaa70a577625a8204fd"
+        },
+        "anim": {
+          "file": "anim/elysium_light_truss_gate.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 76646,
+          "quality": 76,
+          "sha256": "abf945951fb3510a7dc282d107b0c59aeb73b2e39698d26b577202b234af7a89"
         }
       },
       "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
@@ -520,7 +722,25 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_light_truss_gate.glb",
-      "glbBytes": 139264
+      "glbBytes": 139264,
+      "hdStatic": {
+        "file": "hd/static/elysium_light_truss_gate.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 18284,
+        "quality": 84,
+        "sha256": "6a6d59dce59048d680c0305f3691a84c29ee6d22c3b7cfaa70a577625a8204fd"
+      },
+      "anim": {
+        "file": "anim/elysium_light_truss_gate.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 76646,
+        "quality": 76,
+        "sha256": "abf945951fb3510a7dc282d107b0c59aeb73b2e39698d26b577202b234af7a89"
+      }
     },
     {
       "id": "elysium_livehouse_rehearsal",
@@ -542,6 +762,14 @@
           "h": 256,
           "bytes": 6420,
           "sha256": "aca3fab2120e3bac81d5fa17e504fd0a50f8327ae1eeee11067c25182cc248f1"
+        },
+        "hd": {
+          "file": "hd/static/elysium_livehouse_rehearsal.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 13734,
+          "quality": 84,
+          "sha256": "344ff6d4ef2581e8c4bef77ab1b62fb558c218b7305bcbf4bc8d39e5ffb268ab"
         }
       },
       "sourceHash": "ec15302a8552feb946bf5b579ec93b81ab46680583e6d0ab39413edfc855337c",
@@ -571,7 +799,15 @@
       ],
       "qaProfile": "flat",
       "glb": "glb/elysium_livehouse_rehearsal.glb",
-      "glbBytes": 123456
+      "glbBytes": 123456,
+      "hdStatic": {
+        "file": "hd/static/elysium_livehouse_rehearsal.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 13734,
+        "quality": 84,
+        "sha256": "344ff6d4ef2581e8c4bef77ab1b62fb558c218b7305bcbf4bc8d39e5ffb268ab"
+      }
     },
     {
       "id": "elysium_mirror_gate",
@@ -593,6 +829,24 @@
           "h": 256,
           "bytes": 26104,
           "sha256": "7f536ad05b224b944adf420bc40caadba5bf08ff6798868dce9c130ac0dff284"
+        },
+        "hd": {
+          "file": "hd/static/elysium_mirror_gate.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 11622,
+          "quality": 84,
+          "sha256": "899b75833bd30f7756f59caee9ba57240ee5d4ad8ada6bffef550e06f1c15ec1"
+        },
+        "anim": {
+          "file": "anim/elysium_mirror_gate.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 44914,
+          "quality": 76,
+          "sha256": "0a3929c755e2409020f1017cd1799ea7434ccd4f288b37029d24b6633d584ee6"
         }
       },
       "sourceHash": "92d77f1b2d2228a457a362d91d52dcc555d4eedf3bfa4e6cf3cf4293ff2aebe3",
@@ -620,7 +874,25 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_mirror_gate.glb",
-      "glbBytes": 88468
+      "glbBytes": 88468,
+      "hdStatic": {
+        "file": "hd/static/elysium_mirror_gate.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 11622,
+        "quality": 84,
+        "sha256": "899b75833bd30f7756f59caee9ba57240ee5d4ad8ada6bffef550e06f1c15ec1"
+      },
+      "anim": {
+        "file": "anim/elysium_mirror_gate.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 44914,
+        "quality": 76,
+        "sha256": "0a3929c755e2409020f1017cd1799ea7434ccd4f288b37029d24b6633d584ee6"
+      }
     },
     {
       "id": "elysium_neon_crosswalk",
@@ -642,6 +914,14 @@
           "h": 256,
           "bytes": 7448,
           "sha256": "9d66f181a43088a53197c36864f12e72e144d07778ef0c3fad541aaeb91cd136"
+        },
+        "hd": {
+          "file": "hd/static/elysium_neon_crosswalk.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 12258,
+          "quality": 84,
+          "sha256": "5809456a61780d63df72fa37ce4ddc77fc3dfc7bf5cae443810a5e79bd61a420"
         }
       },
       "sourceHash": "49e6f69cc1e33d8672951e89768862527a4516367b0e56f4caac83ee75e5df46",
@@ -670,7 +950,15 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/elysium_neon_crosswalk.glb",
-      "glbBytes": 87564
+      "glbBytes": 87564,
+      "hdStatic": {
+        "file": "hd/static/elysium_neon_crosswalk.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 12258,
+        "quality": 84,
+        "sha256": "5809456a61780d63df72fa37ce4ddc77fc3dfc7bf5cae443810a5e79bd61a420"
+      }
     },
     {
       "id": "elysium_overload_floor",
@@ -692,6 +980,24 @@
           "h": 256,
           "bytes": 40816,
           "sha256": "752e2a582a5be0c53c8f5296e15b44cf5b5480e0e4723144a67b95466b88a0ba"
+        },
+        "hd": {
+          "file": "hd/static/elysium_overload_floor.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 19044,
+          "quality": 84,
+          "sha256": "240619e00f884435bd08c1177b66867e8531f1d7df85b936ca831ef9bebaffa4"
+        },
+        "anim": {
+          "file": "anim/elysium_overload_floor.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 101562,
+          "quality": 76,
+          "sha256": "2c14dfa2d381a99edb05a1abe63673a59262299435bff2157b6bcc38c0f9a832"
         }
       },
       "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
@@ -720,7 +1026,25 @@
       ],
       "qaProfile": "bright_fx",
       "glb": "glb/elysium_overload_floor.glb",
-      "glbBytes": 114612
+      "glbBytes": 114612,
+      "hdStatic": {
+        "file": "hd/static/elysium_overload_floor.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 19044,
+        "quality": 84,
+        "sha256": "240619e00f884435bd08c1177b66867e8531f1d7df85b936ca831ef9bebaffa4"
+      },
+      "anim": {
+        "file": "anim/elysium_overload_floor.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 101562,
+        "quality": 76,
+        "sha256": "2c14dfa2d381a99edb05a1abe63673a59262299435bff2157b6bcc38c0f9a832"
+      }
     },
     {
       "id": "elysium_pyro_cannon",
@@ -742,6 +1066,24 @@
           "h": 256,
           "bytes": 15132,
           "sha256": "12602319f8eb03e1fde134da9c6a48eb522dac855d02eb474424f8f4c541c03b"
+        },
+        "hd": {
+          "file": "hd/static/elysium_pyro_cannon.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 10934,
+          "quality": 84,
+          "sha256": "7ae95b51217bd004c560b995e1fc6c1ad9f6fbe871b408392675518328bd62e1"
+        },
+        "anim": {
+          "file": "anim/elysium_pyro_cannon.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 35700,
+          "quality": 76,
+          "sha256": "30fe976a02248100e18c95c812977f5d3737f9eadd4fe6a43a6c86d1e9b2b428"
         }
       },
       "sourceHash": "d2c57cd27e91ed059bfdd5927989e9e19552f4afb9f23584e95ccf4e0e47ed8e",
@@ -771,7 +1113,25 @@
       ],
       "qaProfile": "bright_fx",
       "glb": "glb/elysium_pyro_cannon.glb",
-      "glbBytes": 91856
+      "glbBytes": 91856,
+      "hdStatic": {
+        "file": "hd/static/elysium_pyro_cannon.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 10934,
+        "quality": 84,
+        "sha256": "7ae95b51217bd004c560b995e1fc6c1ad9f6fbe871b408392675518328bd62e1"
+      },
+      "anim": {
+        "file": "anim/elysium_pyro_cannon.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 35700,
+        "quality": 76,
+        "sha256": "30fe976a02248100e18c95c812977f5d3737f9eadd4fe6a43a6c86d1e9b2b428"
+      }
     },
     {
       "id": "elysium_rodin_alley",
@@ -793,6 +1153,24 @@
           "h": 256,
           "bytes": 28030,
           "sha256": "ba253dabd3e66060f027f210e30675fc43be0b862fb6ac16fc0787b693086e3a"
+        },
+        "hd": {
+          "file": "hd/static/elysium_rodin_alley.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 15620,
+          "quality": 84,
+          "sha256": "d9b34c849ec2562e14fe3a94b96d344aa769ecd8e0b57e8e085ddbebc690e0c1"
+        },
+        "anim": {
+          "file": "anim/elysium_rodin_alley.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 34890,
+          "quality": 76,
+          "sha256": "b28e06295c1b0bc0a6ce2d2ee371c0ef83617a41f9cf110a7e1fdc509f45ea8f"
         }
       },
       "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
@@ -822,7 +1200,25 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/elysium_rodin_alley.glb",
-      "glbBytes": 174820
+      "glbBytes": 174820,
+      "hdStatic": {
+        "file": "hd/static/elysium_rodin_alley.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 15620,
+        "quality": 84,
+        "sha256": "d9b34c849ec2562e14fe3a94b96d344aa769ecd8e0b57e8e085ddbebc690e0c1"
+      },
+      "anim": {
+        "file": "anim/elysium_rodin_alley.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 34890,
+        "quality": 76,
+        "sha256": "b28e06295c1b0bc0a6ce2d2ee371c0ef83617a41f9cf110a7e1fdc509f45ea8f"
+      }
     },
     {
       "id": "elysium_runway",
@@ -844,6 +1240,14 @@
           "h": 256,
           "bytes": 7620,
           "sha256": "40a515d2080d0489dcdd59597b900230f0174104a6b6e27e59cd65e9d13c99e3"
+        },
+        "hd": {
+          "file": "hd/static/elysium_runway.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 16262,
+          "quality": 84,
+          "sha256": "96753071b75c185047f04a4b706529d19bf12bd4ddd160d4f5b680fcd2e0cfa2"
         }
       },
       "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
@@ -872,7 +1276,15 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/elysium_runway.glb",
-      "glbBytes": 198080
+      "glbBytes": 198080,
+      "hdStatic": {
+        "file": "hd/static/elysium_runway.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 16262,
+        "quality": 84,
+        "sha256": "96753071b75c185047f04a4b706529d19bf12bd4ddd160d4f5b680fcd2e0cfa2"
+      }
     },
     {
       "id": "elysium_server_blockade",
@@ -894,6 +1306,14 @@
           "h": 256,
           "bytes": 8596,
           "sha256": "09bcddbf38609dd82ab27f05fcf5bfb1be8b8f2a667f44a048422d91b3261bcf"
+        },
+        "hd": {
+          "file": "hd/static/elysium_server_blockade.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 16912,
+          "quality": 84,
+          "sha256": "2982cf68b85ce789f94e314fc483ed021700125d718a422ae701494182ec7853"
         }
       },
       "sourceHash": "921e50f6098af6a5f756e6a2a20a8ec2bb2052f73c10ff8a4fa658fb563db85b",
@@ -922,7 +1342,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_server_blockade.glb",
-      "glbBytes": 175292
+      "glbBytes": 175292,
+      "hdStatic": {
+        "file": "hd/static/elysium_server_blockade.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 16912,
+        "quality": 84,
+        "sha256": "2982cf68b85ce789f94e314fc483ed021700125d718a422ae701494182ec7853"
+      }
     },
     {
       "id": "elysium_skybridge",
@@ -944,6 +1372,24 @@
           "h": 256,
           "bytes": 26066,
           "sha256": "c3683ef660fd6297ecce2c0f22e735c061a983a3254db4e0d4cf634f7ef57c0d"
+        },
+        "hd": {
+          "file": "hd/static/elysium_skybridge.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 18868,
+          "quality": 84,
+          "sha256": "e3180c9e65c09a8eb4ff288b972865c1214bfe9df27593ccf8b4cb90dfabbc1a"
+        },
+        "anim": {
+          "file": "anim/elysium_skybridge.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 50734,
+          "quality": 76,
+          "sha256": "6dd94c16191c03911d945f85bff27fafae507f343cc7574f327530e9d38e26ba"
         }
       },
       "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
@@ -973,7 +1419,25 @@
       ],
       "qaProfile": "elevated",
       "glb": "glb/elysium_skybridge.glb",
-      "glbBytes": 82896
+      "glbBytes": 82896,
+      "hdStatic": {
+        "file": "hd/static/elysium_skybridge.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 18868,
+        "quality": 84,
+        "sha256": "e3180c9e65c09a8eb4ff288b972865c1214bfe9df27593ccf8b4cb90dfabbc1a"
+      },
+      "anim": {
+        "file": "anim/elysium_skybridge.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 50734,
+        "quality": 76,
+        "sha256": "6dd94c16191c03911d945f85bff27fafae507f343cc7574f327530e9d38e26ba"
+      }
     },
     {
       "id": "elysium_speaker_rig",
@@ -995,6 +1459,14 @@
           "h": 256,
           "bytes": 8252,
           "sha256": "d2cdfc2eb7629c4ade5bea9a63dd076bf977193ce731fffe6d17f4f135ba7c4b"
+        },
+        "hd": {
+          "file": "hd/static/elysium_speaker_rig.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 15862,
+          "quality": 84,
+          "sha256": "5878340f41c81f43d96fdfe6ad9a00b05d8d8e13b00df732a3c11f60d1e6b1a4"
         }
       },
       "sourceHash": "dac1012c7b802e693536a2d8f7fe9acc572e7645582e4de9485898ecd933435b",
@@ -1022,7 +1494,15 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_speaker_rig.glb",
-      "glbBytes": 141744
+      "glbBytes": 141744,
+      "hdStatic": {
+        "file": "hd/static/elysium_speaker_rig.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 15862,
+        "quality": 84,
+        "sha256": "5878340f41c81f43d96fdfe6ad9a00b05d8d8e13b00df732a3c11f60d1e6b1a4"
+      }
     },
     {
       "id": "elysium_stage",
@@ -1044,6 +1524,24 @@
           "h": 256,
           "bytes": 10572,
           "sha256": "172fc6f7f3cf1bc89f69704a4663f64d2d070a6d821c769fdd7ea54513220fcc"
+        },
+        "hd": {
+          "file": "hd/static/elysium_stage.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 16428,
+          "quality": 84,
+          "sha256": "6acf2a7c2fa8e7ba4036f3394fc9b8786c90d9ed755b029b74367f338225f891"
+        },
+        "anim": {
+          "file": "anim/elysium_stage.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 65142,
+          "quality": 76,
+          "sha256": "811b041da87283cbfeccb980163424ddeb299c80145c6e54bd116b7f7e330cbc"
         }
       },
       "sourceHash": "6a3c03d9c8c7d0e1a0bfa6dc697cf701a28cb27175cbbb1b5fc2ce27a653a1f1",
@@ -1075,7 +1573,25 @@
       "seamlessX": false,
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_stage.glb",
-      "glbBytes": 166200
+      "glbBytes": 166200,
+      "hdStatic": {
+        "file": "hd/static/elysium_stage.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 16428,
+        "quality": 84,
+        "sha256": "6acf2a7c2fa8e7ba4036f3394fc9b8786c90d9ed755b029b74367f338225f891"
+      },
+      "anim": {
+        "file": "anim/elysium_stage.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 65142,
+        "quality": 76,
+        "sha256": "811b041da87283cbfeccb980163424ddeb299c80145c6e54bd116b7f7e330cbc"
+      }
     },
     {
       "id": "elysium_stream_pod",
@@ -1097,6 +1613,24 @@
           "h": 256,
           "bytes": 32402,
           "sha256": "3f4c7a29c8434ffdc279fc8c2e3752c0a07af9a153f21db49465be5432dac60b"
+        },
+        "hd": {
+          "file": "hd/static/elysium_stream_pod.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 18626,
+          "quality": 84,
+          "sha256": "b4f088940be4e38f16b20170810299c2b4a8dfaa383853befcb0269a5db3ac9d"
+        },
+        "anim": {
+          "file": "anim/elysium_stream_pod.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 86076,
+          "quality": 76,
+          "sha256": "ff33e799f01472767720527dde701b49a8657943da1dfc4277c498a78bfba14c"
         }
       },
       "sourceHash": "49e6f69cc1e33d8672951e89768862527a4516367b0e56f4caac83ee75e5df46",
@@ -1124,7 +1658,25 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_stream_pod.glb",
-      "glbBytes": 108232
+      "glbBytes": 108232,
+      "hdStatic": {
+        "file": "hd/static/elysium_stream_pod.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 18626,
+        "quality": 84,
+        "sha256": "b4f088940be4e38f16b20170810299c2b4a8dfaa383853befcb0269a5db3ac9d"
+      },
+      "anim": {
+        "file": "anim/elysium_stream_pod.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 86076,
+        "quality": 76,
+        "sha256": "ff33e799f01472767720527dde701b49a8657943da1dfc4277c498a78bfba14c"
+      }
     },
     {
       "id": "elysium_vinyl_vault",
@@ -1146,6 +1698,24 @@
           "h": 256,
           "bytes": 32102,
           "sha256": "adba4fcdaa785d17d13dae898f59c539d6051dcf3c1ecd09ad0be5f56308a4fa"
+        },
+        "hd": {
+          "file": "hd/static/elysium_vinyl_vault.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 14750,
+          "quality": 84,
+          "sha256": "f2d47eb64a3571e3025a76e82f98b0c1f507c0a565253047e204d4264080c5c8"
+        },
+        "anim": {
+          "file": "anim/elysium_vinyl_vault.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 62432,
+          "quality": 76,
+          "sha256": "56aa1abf65af7b5ae74c0c84784c44fbd908b3a442d6a7f896233d59d697d0cb"
         }
       },
       "sourceHash": "fbb4bd708fef2b397ead9c200e43eca08fa3eadbb2f09d5952dcfcc1d7ac5e7c",
@@ -1175,7 +1745,25 @@
       ],
       "qaProfile": "tall_edge",
       "glb": "glb/elysium_vinyl_vault.glb",
-      "glbBytes": 145112
+      "glbBytes": 145112,
+      "hdStatic": {
+        "file": "hd/static/elysium_vinyl_vault.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 14750,
+        "quality": 84,
+        "sha256": "f2d47eb64a3571e3025a76e82f98b0c1f507c0a565253047e204d4264080c5c8"
+      },
+      "anim": {
+        "file": "anim/elysium_vinyl_vault.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 62432,
+        "quality": 76,
+        "sha256": "56aa1abf65af7b5ae74c0c84784c44fbd908b3a442d6a7f896233d59d697d0cb"
+      }
     },
     {
       "id": "highground",
@@ -1197,6 +1785,14 @@
           "h": 256,
           "bytes": 6308,
           "sha256": "6b351e5195116c38dcef811b5078434f53c472f2cede5afeb5ed5f850fbb450d"
+        },
+        "hd": {
+          "file": "hd/static/highground.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 11094,
+          "quality": 84,
+          "sha256": "325666bb3ad5e35cffa9e76999eb14f3fad6a604b7e16e06a28088b070fa853d"
         }
       },
       "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
@@ -1224,7 +1820,15 @@
       ],
       "qaProfile": "elevated",
       "glb": "glb/highground.glb",
-      "glbBytes": 143124
+      "glbBytes": 143124,
+      "hdStatic": {
+        "file": "hd/static/highground.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 11094,
+        "quality": 84,
+        "sha256": "325666bb3ad5e35cffa9e76999eb14f3fad6a604b7e16e06a28088b070fa853d"
+      }
     },
     {
       "id": "ice",
@@ -1246,6 +1850,14 @@
           "h": 256,
           "bytes": 9620,
           "sha256": "2d4450457ae3ee53e4fbbbcb2a2377a81626a748bf1dd0577bdea83b9df336ac"
+        },
+        "hd": {
+          "file": "hd/static/ice.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 21550,
+          "quality": 84,
+          "sha256": "2a6bd2034ac40c42a890fca642228a873bce81f45a979ca784d722f84b8b89ea"
         }
       },
       "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
@@ -1275,7 +1887,15 @@
       "seamlessX": true,
       "qaProfile": "bright_fx",
       "glb": "glb/ice.glb",
-      "glbBytes": 190116
+      "glbBytes": 190116,
+      "hdStatic": {
+        "file": "hd/static/ice.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 21550,
+        "quality": 84,
+        "sha256": "2a6bd2034ac40c42a890fca642228a873bce81f45a979ca784d722f84b8b89ea"
+      }
     },
     {
       "id": "lava",
@@ -1297,6 +1917,24 @@
           "h": 256,
           "bytes": 42212,
           "sha256": "9cd750ce521b306a86fedfeb40d14edeec6213651178157705b776ef5b475c77"
+        },
+        "hd": {
+          "file": "hd/static/lava.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 10380,
+          "quality": 84,
+          "sha256": "3e5b43872f5d483622a5adbd3e0098ee05e337ddb806f63a88702901ce187e84"
+        },
+        "anim": {
+          "file": "anim/lava.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 62328,
+          "quality": 76,
+          "sha256": "109fa7d134ef890573f06b00ab35f56719da56e3ea0080f694f06750d7e36fb7"
         }
       },
       "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
@@ -1328,7 +1966,25 @@
       "seamlessX": true,
       "qaProfile": "bright_fx",
       "glb": "glb/lava.glb",
-      "glbBytes": 135376
+      "glbBytes": 135376,
+      "hdStatic": {
+        "file": "hd/static/lava.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 10380,
+        "quality": 84,
+        "sha256": "3e5b43872f5d483622a5adbd3e0098ee05e337ddb806f63a88702901ce187e84"
+      },
+      "anim": {
+        "file": "anim/lava.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 62328,
+        "quality": 76,
+        "sha256": "109fa7d134ef890573f06b00ab35f56719da56e3ea0080f694f06750d7e36fb7"
+      }
     },
     {
       "id": "noise",
@@ -1350,6 +2006,24 @@
           "h": 256,
           "bytes": 11956,
           "sha256": "464037793e3ecd6134ce1e3dec75eb0f0550b0479cb3af712e01275d26db474d"
+        },
+        "hd": {
+          "file": "hd/static/noise.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 20364,
+          "quality": 84,
+          "sha256": "51805ca107799fd9885fbe194807edaafab9ec8782ef7aba4be81e6bc33e4fbb"
+        },
+        "anim": {
+          "file": "anim/noise.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 109212,
+          "quality": 76,
+          "sha256": "cb4c1ab31e686ec0265e5f85db75be8bcb38e4b85fc466e13b6b9c99391a26af"
         }
       },
       "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
@@ -1378,7 +2052,25 @@
       ],
       "qaProfile": "bright_fx",
       "glb": "glb/noise.glb",
-      "glbBytes": 154672
+      "glbBytes": 154672,
+      "hdStatic": {
+        "file": "hd/static/noise.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 20364,
+        "quality": 84,
+        "sha256": "51805ca107799fd9885fbe194807edaafab9ec8782ef7aba4be81e6bc33e4fbb"
+      },
+      "anim": {
+        "file": "anim/noise.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 109212,
+        "quality": 76,
+        "sha256": "cb4c1ab31e686ec0265e5f85db75be8bcb38e4b85fc466e13b6b9c99391a26af"
+      }
     },
     {
       "id": "plain",
@@ -1400,6 +2092,14 @@
           "h": 256,
           "bytes": 4810,
           "sha256": "94913adec25c64db63a774ed54065870b8f93c75cd350489ccb2c7c54a7d569b"
+        },
+        "hd": {
+          "file": "hd/static/plain.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 8708,
+          "quality": 84,
+          "sha256": "8df639ef51a37cd8af3b5a2576e0d2a1ed8301a51af93f0e7a7525ccf9a5744c"
         }
       },
       "sourceHash": "40dc2cdeadb4344d3e4cd3143a95dba0b12faf620ec8e5264b7d772cd0d2b9b8",
@@ -1429,7 +2129,15 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/plain.glb",
-      "glbBytes": 101396
+      "glbBytes": 101396,
+      "hdStatic": {
+        "file": "hd/static/plain.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 8708,
+        "quality": 84,
+        "sha256": "8df639ef51a37cd8af3b5a2576e0d2a1ed8301a51af93f0e7a7525ccf9a5744c"
+      }
     },
     {
       "id": "portal",
@@ -1451,6 +2159,24 @@
           "h": 256,
           "bytes": 8066,
           "sha256": "9af2a8d2359db462db023cdb6923a941238535bb578ac282dfe08857c8b6abfe"
+        },
+        "hd": {
+          "file": "hd/static/portal.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 16810,
+          "quality": 84,
+          "sha256": "25ab8e5056ef4dffbbdb0b436750ea680d4ae9ca1e9a77418af4f8dabe55a883"
+        },
+        "anim": {
+          "file": "anim/portal.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 83512,
+          "quality": 76,
+          "sha256": "ee70d14475235f8cdeb9b4022b57765fc0c9e9b31be041ff289ae24e195ebaa8"
         }
       },
       "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
@@ -1482,7 +2208,25 @@
       "seamlessX": false,
       "qaProfile": "tall_edge",
       "glb": "glb/portal.glb",
-      "glbBytes": 123160
+      "glbBytes": 123160,
+      "hdStatic": {
+        "file": "hd/static/portal.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 16810,
+        "quality": 84,
+        "sha256": "25ab8e5056ef4dffbbdb0b436750ea680d4ae9ca1e9a77418af4f8dabe55a883"
+      },
+      "anim": {
+        "file": "anim/portal.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 83512,
+        "quality": 76,
+        "sha256": "ee70d14475235f8cdeb9b4022b57765fc0c9e9b31be041ff289ae24e195ebaa8"
+      }
     },
     {
       "id": "prop_turret",
@@ -1504,6 +2248,14 @@
           "h": 256,
           "bytes": 5414,
           "sha256": "d75470b0b75ef289931f133532dc0ba37a05955beea2875cab70605610d28e99"
+        },
+        "hd": {
+          "file": "hd/static/prop_turret.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 12098,
+          "quality": 84,
+          "sha256": "2ffe7316487c7cb47e2055949c7e83aa162ffa69ba69a041e15593e5cbd73d7b"
         }
       },
       "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
@@ -1535,7 +2287,15 @@
       "seamlessX": false,
       "qaProfile": "flat",
       "glb": "glb/prop_turret.glb",
-      "glbBytes": 120468
+      "glbBytes": 120468,
+      "hdStatic": {
+        "file": "hd/static/prop_turret.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 12098,
+        "quality": 84,
+        "sha256": "2ffe7316487c7cb47e2055949c7e83aa162ffa69ba69a041e15593e5cbd73d7b"
+      }
     },
     {
       "id": "pure",
@@ -1557,6 +2317,24 @@
           "h": 256,
           "bytes": 9776,
           "sha256": "42b67585159ab01dc1c76580e0a296d072e9a621c3f364b31fe3b6fd9285c5db"
+        },
+        "hd": {
+          "file": "hd/static/pure.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 18468,
+          "quality": 84,
+          "sha256": "6eb00dfc96e3e7684cd58d2ec2d59cc91e5fc539003adbeff99a3f5f541f0aa9"
+        },
+        "anim": {
+          "file": "anim/pure.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 97044,
+          "quality": 76,
+          "sha256": "213173a4b9923bcc51577320bfc26480fd2e57f069bab1942d578cb1ac710598"
         }
       },
       "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
@@ -1585,7 +2363,25 @@
       ],
       "qaProfile": "flat",
       "glb": "glb/pure.glb",
-      "glbBytes": 289540
+      "glbBytes": 289540,
+      "hdStatic": {
+        "file": "hd/static/pure.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 18468,
+        "quality": 84,
+        "sha256": "6eb00dfc96e3e7684cd58d2ec2d59cc91e5fc539003adbeff99a3f5f541f0aa9"
+      },
+      "anim": {
+        "file": "anim/pure.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 97044,
+        "quality": 76,
+        "sha256": "213173a4b9923bcc51577320bfc26480fd2e57f069bab1942d578cb1ac710598"
+      }
     },
     {
       "id": "rubble",
@@ -1607,6 +2403,14 @@
           "h": 256,
           "bytes": 8382,
           "sha256": "143ddd3337ebfabd1296d1cd990aa490ae1974480f653ea0e47e53a3f2663964"
+        },
+        "hd": {
+          "file": "hd/static/rubble.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 13942,
+          "quality": 84,
+          "sha256": "0e3220b8081af7a96bbdcc69a411ff5c118e43f408e67da0f7057aa2eb2b9353"
         }
       },
       "sourceHash": "2962cc92e5c988f059a2d0bf36426bf8a578ddc899fde59447d910846a456fdb",
@@ -1635,7 +2439,15 @@
       ],
       "qaProfile": "flat",
       "glb": "glb/rubble.glb",
-      "glbBytes": 234260
+      "glbBytes": 234260,
+      "hdStatic": {
+        "file": "hd/static/rubble.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 13942,
+        "quality": 84,
+        "sha256": "0e3220b8081af7a96bbdcc69a411ff5c118e43f408e67da0f7057aa2eb2b9353"
+      }
     },
     {
       "id": "shift",
@@ -1657,6 +2469,14 @@
           "h": 256,
           "bytes": 9378,
           "sha256": "73cb36a0dee8aabe2fb0d142232e8601b72e4679eba77718408ffe1f92e5b7ff"
+        },
+        "hd": {
+          "file": "hd/static/shift.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 17086,
+          "quality": 84,
+          "sha256": "7f8a56eb5c8e90ad909562299fc446a727d673b5812c28045271179b8356696e"
         }
       },
       "sourceHash": "97b1ddc0896b4dfa09a729c4ed467723ac5099b586051b71a0f79681919ba656",
@@ -1688,7 +2508,15 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/shift.glb",
-      "glbBytes": 194728
+      "glbBytes": 194728,
+      "hdStatic": {
+        "file": "hd/static/shift.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 17086,
+        "quality": 84,
+        "sha256": "7f8a56eb5c8e90ad909562299fc446a727d673b5812c28045271179b8356696e"
+      }
     },
     {
       "id": "water",
@@ -1710,6 +2538,24 @@
           "h": 256,
           "bytes": 45096,
           "sha256": "c170cc4f37f081be1218cd78afa212afd1d1cd96532223fe8a92ee8c3addbf80"
+        },
+        "hd": {
+          "file": "hd/static/water.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 8014,
+          "quality": 84,
+          "sha256": "c3a6d92aa5349818141835b2755e1a828b7edcfb5fbbbc206adf184b6bdc338d"
+        },
+        "anim": {
+          "file": "anim/water.webp",
+          "frames": 12,
+          "fps": 10,
+          "w": 384,
+          "h": 384,
+          "bytes": 19314,
+          "quality": 76,
+          "sha256": "398dd349f192ba54d4fc0de08665b2ef3abae3030c6824781557728b24b43fe1"
         }
       },
       "sourceHash": "6a3c03d9c8c7d0e1a0bfa6dc697cf701a28cb27175cbbb1b5fc2ce27a653a1f1",
@@ -1741,7 +2587,25 @@
       "seamlessX": true,
       "qaProfile": "flat",
       "glb": "glb/water.glb",
-      "glbBytes": 50000
+      "glbBytes": 50000,
+      "hdStatic": {
+        "file": "hd/static/water.webp",
+        "w": 512,
+        "h": 512,
+        "bytes": 8014,
+        "quality": 84,
+        "sha256": "c3a6d92aa5349818141835b2755e1a828b7edcfb5fbbbc206adf184b6bdc338d"
+      },
+      "anim": {
+        "file": "anim/water.webp",
+        "frames": 12,
+        "fps": 10,
+        "w": 384,
+        "h": 384,
+        "bytes": 19314,
+        "quality": 76,
+        "sha256": "398dd349f192ba54d4fc0de08665b2ef3abae3030c6824781557728b24b43fe1"
+      }
     }
   ]
 }

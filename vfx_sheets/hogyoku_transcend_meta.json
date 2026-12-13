@@ -1,0 +1,19 @@
+{
+  "id": "hogyoku_transcend",
+  "name": "崩玉超脱 · 六翼晶环",
+  "batch": "B1",
+  "sheet": "hogyoku_transcend_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 320,
+  "frameHeight": 180,
+  "sheetWidth": 1920,
+  "sheetHeight": 900,
+  "sheetBytes": 168302,
+  "hasAlpha": true,
+  "safeZoneCenter40Pct": true,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp",
+  "renderSeconds": 8.69
+}

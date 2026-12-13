@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "region": "高天神原区",
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg libwebp_anim",
+  "resolution": "512x512",
+  "frames": 14,
+  "fps": 14,
+  "safeZoneRule": "central 40% (x,y in [30%,70%]) clear for portrait face",
+  "limits": {
+    "animMaxKB": 200,
+    "staticMaxKB": 45
+  },
+  "assets": [
+    {
+      "id": "gt_vfx_ofuda_barrier",
+      "name": "金箔八角符咒结界",
+      "description": "金箔八角符咒法阵旋转张开 + 外圈浮空朱砂纸符",
+      "palette": [
+        "#F2C96B",
+        "#B83B3B",
+        "#FFF3C4"
+      ],
+      "animWebp": "gt_vfx_ofuda_barrier.webp",
+      "animBytes": 195038,
+      "animKB": 190.47,
+      "animResolution": "384x384",
+      "animQuality": 62,
+      "frames": 14,
+      "fps": 14,
+      "staticWebp": "gt_vfx_ofuda_barrier_static.webp",
+      "staticBytes": 29068,
+      "staticKB": 28.39,
+      "staticQuality": 84,
+      "climaxFrame": 7,
+      "alphaVerified": true,
+      "transparentRatio": 0.7947,
+      "center40SafeZoneClear": true,
+      "center40MaxAlphaAllFrames": 0,
+      "renderSec": 4.3
+    },
+    {
+      "id": "gt_vfx_kitsunebi",
+      "name": "青碧妖紫双螺旋狐火",
+      "description": "青碧与妖紫双股螺旋狐火拖尾沿边缘升腾爆散",
+      "palette": [
+        "#3CE0CE",
+        "#9E72E0",
+        "#C8FFF8"
+      ],
+      "animWebp": "gt_vfx_kitsunebi.webp",
+      "animBytes": 190116,
+      "animKB": 185.66,
+      "animResolution": "512x512",
+      "animQuality": 68,
+      "frames": 14,
+      "fps": 14,
+      "staticWebp": "gt_vfx_kitsunebi_static.webp",
+      "staticBytes": 20428,
+      "staticKB": 19.95,
+      "staticQuality": 84,
+      "climaxFrame": 7,
+      "alphaVerified": true,
+      "transparentRatio": 0.8561,
+      "center40SafeZoneClear": true,
+      "center40MaxAlphaAllFrames": 0,
+      "renderSec": 1.77
+    },
+    {
+      "id": "gt_vfx_kagura_bell",
+      "name": "神乐铃金波星屑",
+      "description": "神乐铃双层金色光纹扩散波环 + 金箔星屑飞散",
+      "palette": [
+        "#F7D774",
+        "#FFF5CC",
+        "#E39E34"
+      ],
+      "animWebp": "gt_vfx_kagura_bell.webp",
+      "animBytes": 193604,
+      "animKB": 189.07,
+      "animResolution": "512x512",
+      "animQuality": 52,
+      "frames": 14,
+      "fps": 14,
+      "staticWebp": "gt_vfx_kagura_bell_static.webp",
+      "staticBytes": 22268,
+      "staticKB": 21.75,
+      "staticQuality": 84,
+      "climaxFrame": 6,
+      "alphaVerified": true,
+      "transparentRatio": 0.7912,
+      "center40SafeZoneClear": true,
+      "center40MaxAlphaAllFrames": 0,
+      "renderSec": 1.69
+    },
+    {
+      "id": "gt_vfx_iaido_slash",
+      "name": "赤红白金居合弯月斩",
+      "description": "赤红与白金弯月居合斩光高速掠过外弧 + 边缘火花",
+      "palette": [
+        "#E0463A",
+        "#F7DC9E",
+        "#FFF8E6"
+      ],
+      "animWebp": "gt_vfx_iaido_slash.webp",
+      "animBytes": 203344,
+      "animKB": 198.58,
+      "animResolution": "512x512",
+      "animQuality": 68,
+      "frames": 14,
+      "fps": 14,
+      "staticWebp": "gt_vfx_iaido_slash_static.webp",
+      "staticBytes": 20848,
+      "staticKB": 20.36,
+      "staticQuality": 84,
+      "climaxFrame": 6,
+      "alphaVerified": true,
+      "transparentRatio": 0.763,
+      "center40SafeZoneClear": true,
+      "center40MaxAlphaAllFrames": 0,
+      "renderSec": 1.68
+    }
+  ]
+}

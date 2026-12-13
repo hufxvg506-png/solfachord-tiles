@@ -1,0 +1,30 @@
+{
+  "id": "pk_rocket_airdrop",
+  "name": "极乐全息火箭空投",
+  "batch": "B3",
+  "sheetFile": "pk_rocket_airdrop_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 188080,
+  "webpQuality": 72,
+  "durationMs": 1200,
+  "safeCenterPct": 40,
+  "blend": "source-over",
+  "palette": [
+    "#00F5D4",
+    "#FF176B",
+    "#FFB020",
+    "#FFFFFF"
+  ],
+  "description": "全息霓虹火箭 3D 外弧俯冲空投 + 赛博礼花多环爆散",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 2.98
+}

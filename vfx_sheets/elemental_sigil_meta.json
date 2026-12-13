@@ -1,0 +1,32 @@
+{
+  "id": "elemental_sigil",
+  "name": "九相位立体星环法阵",
+  "description": "九相位 3D 立体星环法阵贴地对旋",
+  "batch": "B2",
+  "sheet": "elemental_sigil_sheet.webp",
+  "cols": 6,
+  "rows": 5,
+  "frames": 30,
+  "fps": 24,
+  "durationMs": 1250,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1280,
+  "bytes": 116584,
+  "kb": 113.85,
+  "quality": 76,
+  "palette": [
+    "#F5D576",
+    "#4DE6FF",
+    "#7B6BFF",
+    "#FFF9E0"
+  ],
+  "composition": "25deg_oblique_ground_surround",
+  "alphaVerified": true,
+  "transparentRatio": 0.911,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 5.5,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}
