@@ -1,0 +1,32 @@
+{
+  "id": "blade_flurry",
+  "name": "寒青白金高速连斩",
+  "description": "多角度高速交错寒青×白金刀光弧 + 边缘火星",
+  "batch": "C1",
+  "sheetFile": "blade_flurry_sheet.webp",
+  "cols": 5,
+  "rows": 4,
+  "frames": 20,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "durationMs": 667,
+  "safeCenterPct": 40,
+  "sheetWidth": 1280,
+  "sheetHeight": 1024,
+  "bytes": 53028,
+  "kb": 51.79,
+  "quality": 76,
+  "palette": [
+    "#4CF2FF",
+    "#FFF3D1",
+    "#FFFFFF",
+    "#2388E8"
+  ],
+  "alphaVerified": true,
+  "transparentRatio": 0.8689,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 4.41,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

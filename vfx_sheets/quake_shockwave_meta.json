@@ -1,0 +1,32 @@
+{
+  "id": "quake_shockwave",
+  "name": "贴地岩裂冲击波·飞溅碎土粒",
+  "batch": "C2",
+  "sheetFile": "quake_shockwave_sheet.webp",
+  "cols": 5,
+  "rows": 4,
+  "frames": 20,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1280,
+  "sheetHeight": 1024,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 136982,
+  "webpQuality": 66,
+  "durationMs": 667,
+  "safeCenterPct": 40,
+  "safeCenterMaxAlpha": 0,
+  "outerMaxAlpha": 255,
+  "blend": "source-over",
+  "palette": [
+    "#FDE047",
+    "#F97316",
+    "#A16207",
+    "#573B26"
+  ],
+  "description": "25度贴地立体环形岩裂冲击波 + 两侧飞溅碎土岩粒",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 1.81
+}

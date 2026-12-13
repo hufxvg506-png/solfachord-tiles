@@ -1,0 +1,32 @@
+{
+  "id": "ballistic_burst",
+  "name": "曳光弹道连射·边缘爆点火星",
+  "batch": "C2",
+  "sheetFile": "ballistic_burst_sheet.webp",
+  "cols": 5,
+  "rows": 4,
+  "frames": 20,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1280,
+  "sheetHeight": 1024,
+  "pixFmt": "yuva420p",
+  "hasAlpha": true,
+  "bytes": 51098,
+  "webpQuality": 78,
+  "durationMs": 667,
+  "safeCenterPct": 40,
+  "safeCenterMaxAlpha": 0,
+  "outerMaxAlpha": 255,
+  "blend": "source-over",
+  "palette": [
+    "#FFFFFF",
+    "#FFE066",
+    "#FF7A1A",
+    "#38BDF8"
+  ],
+  "description": "多道高亮曳光弹道沿外走廊连射 + 边缘爆点火星飞溅",
+  "engine": "BLENDER_EEVEE",
+  "renderSec": 1.84
+}

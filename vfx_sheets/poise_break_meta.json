@@ -1,0 +1,32 @@
+{
+  "id": "poise_break",
+  "name": "琥珀护盾崩解破韧",
+  "description": "外圈棱形琥珀护盾晶面爆裂四散 + 震荡环",
+  "batch": "C1",
+  "sheetFile": "poise_break_sheet.webp",
+  "cols": 5,
+  "rows": 4,
+  "frames": 20,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "durationMs": 667,
+  "safeCenterPct": 40,
+  "sheetWidth": 1280,
+  "sheetHeight": 1024,
+  "bytes": 104424,
+  "kb": 101.98,
+  "quality": 76,
+  "palette": [
+    "#FFB636",
+    "#FFF0B8",
+    "#FF6A1A",
+    "#FFE49E"
+  ],
+  "alphaVerified": true,
+  "transparentRatio": 0.8731,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 1.93,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}

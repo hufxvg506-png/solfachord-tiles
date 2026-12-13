@@ -1,0 +1,32 @@
+{
+  "id": "heavy_cleave",
+  "name": "赤金重劈碎裂斩",
+  "description": "厚重赤金斜劈宽刀光 + 底部冲击碎裂弧",
+  "batch": "C1",
+  "sheetFile": "heavy_cleave_sheet.webp",
+  "cols": 5,
+  "rows": 4,
+  "frames": 20,
+  "fps": 30,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "durationMs": 667,
+  "safeCenterPct": 40,
+  "sheetWidth": 1280,
+  "sheetHeight": 1024,
+  "bytes": 72116,
+  "kb": 70.43,
+  "quality": 76,
+  "palette": [
+    "#FF5A2E",
+    "#FFD166",
+    "#FFF6DB",
+    "#B82418"
+  ],
+  "alphaVerified": true,
+  "transparentRatio": 0.8593,
+  "center40SafeZoneClear": true,
+  "center40MaxAlphaAllFrames": 0,
+  "renderSec": 1.77,
+  "renderer": "Blender 5.3 (BLENDER_EEVEE) + FFmpeg 9.1 libwebp"
+}
