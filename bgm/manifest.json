@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "playlists": [
+    {
+      "id": "touhou",
+      "title": "东方精选",
+      "order": 15
+    },
+    {
+      "id": "custom_cloud",
+      "title": "精选日常",
+      "order": 18
+    }
+  ],
+  "districtRules": [
+    {
+      "key": "cloud_touhou_eastern",
+      "match": "高天神原|岁时画境|巨神汤屋",
+      "playlists": [
+        "touhou"
+      ],
+      "priority": 30
+    }
+  ],
+  "tracks": [
+    {
+      "id": "bgm_01_01_arranged_by_aocha_affac9ce",
+      "title": "秘匿されたフォーシーズンズ",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_01_01_arranged_by_aocha_affac9ce.mp3",
+      "gain": 0.95,
+      "order": 10
+    },
+    {
+      "id": "bgm_02_02_arranged_by_aocha_b148f458",
+      "title": "クレイジーバックダンサーズ",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_02_02_arranged_by_aocha_b148f458.mp3",
+      "gain": 0.95,
+      "order": 20
+    },
+    {
+      "id": "bgm_03_03_arranged_by_aocha_35330b41",
+      "title": "イントゥ・バックドア",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_03_03_arranged_by_aocha_35330b41.mp3",
+      "gain": 0.95,
+      "order": 30
+    },
+    {
+      "id": "bgm_04_04_arranged_by_aocha_aea7f3c4",
+      "title": "幻想のホワイトトラベラー",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_04_04_arranged_by_aocha_aea7f3c4.mp3",
+      "gain": 0.95,
+      "order": 40
+    },
+    {
+      "id": "bgm_05_05_arranged_by_aocha_8f2e5ddd",
+      "title": "もうドアには入れない",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_05_05_arranged_by_aocha_8f2e5ddd.mp3",
+      "gain": 0.95,
+      "order": 50
+    },
+    {
+      "id": "bgm_06_06_arranged_by_aocha_700c734b",
+      "title": "凍りついた永遠の都",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "岁时画境",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_06_06_arranged_by_aocha_700c734b.mp3",
+      "gain": 0.95,
+      "order": 60
+    },
+    {
+      "id": "bgm_07_07_arranged_by_aocha_e1472340",
+      "title": "禁断の扉の向こうは、この世かあの世か",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_07_07_arranged_by_aocha_e1472340.mp3",
+      "gain": 0.95,
+      "order": 70
+    },
+    {
+      "id": "bgm_08_08_arranged_by_aocha_5660a761",
+      "title": "春の湊に",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "岁时画境",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_08_08_arranged_by_aocha_5660a761.mp3",
+      "gain": 0.95,
+      "order": 80
+    },
+    {
+      "id": "bgm_09_09_arranged_by_aocha_dde8e63a",
+      "title": "希望の星は青霄に昇る",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "千夏学园",
+      "tags": [
+        "东方",
+        "日常"
+      ],
+      "file": "bgm_09_09_arranged_by_aocha_dde8e63a.mp3",
+      "gain": 0.95,
+      "order": 90
+    },
+    {
+      "id": "bgm_10_10_arranged_by_aocha_155c4803",
+      "title": "緑眼のジェラシー",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "白银迷宫",
+      "tags": [
+        "东方",
+        "地灵殿",
+        "迷宫"
+      ],
+      "file": "bgm_10_10_arranged_by_aocha_155c4803.mp3",
+      "gain": 0.95,
+      "order": 100
+    },
+    {
+      "id": "bgm_11_11_arranged_by_aocha_f22336e5",
+      "title": "無何有の郷",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "岁时画境",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_11_11_arranged_by_aocha_f22336e5.mp3",
+      "gain": 0.95,
+      "order": 110
+    },
+    {
+      "id": "bgm_12_12_arranged_by_aocha_044a4e7c",
+      "title": "真夏の妖精の夢",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "岁时画境",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_12_12_arranged_by_aocha_044a4e7c.mp3",
+      "gain": 0.95,
+      "order": 120
+    },
+    {
+      "id": "bgm_13_13_arranged_by_aocha_35b72549",
+      "title": "妖怪の山",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "天狗",
+        "和风"
+      ],
+      "file": "bgm_13_13_arranged_by_aocha_35b72549.mp3",
+      "gain": 0.95,
+      "order": 130
+    },
+    {
+      "id": "bgm_14_14_arranged_by_aocha_bc6da0d5",
+      "title": "少女さとり",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "白银迷宫",
+      "tags": [
+        "东方",
+        "地灵殿",
+        "迷宫"
+      ],
+      "file": "bgm_14_14_arranged_by_aocha_bc6da0d5.mp3",
+      "gain": 0.95,
+      "order": 140
+    },
+    {
+      "id": "bgm_15_15_arranged_by_aocha_38c473b3",
+      "title": "幽霊楽団",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "绯月魔宴",
+      "tags": [
+        "东方",
+        "夜色"
+      ],
+      "file": "bgm_15_15_arranged_by_aocha_38c473b3.mp3",
+      "gain": 0.95,
+      "order": 150
+    },
+    {
+      "id": "bgm_16_16_arranged_by_aocha_e6a9d672",
+      "title": "遠野幻想物語",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_16_16_arranged_by_aocha_e6a9d672.mp3",
+      "gain": 0.95,
+      "order": 160
+    },
+    {
+      "id": "bgm_17_17_arranged_by_aocha_a905e577",
+      "title": "神々が恋した幻想郷",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_17_17_arranged_by_aocha_a905e577.mp3",
+      "gain": 0.95,
+      "order": 170
+    },
+    {
+      "id": "bgm_18_18_3_1_arranged_by_aocha_232af2c2",
+      "title": "開いた第3の瞳【ハルトマンの妖怪少女 #1】",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "白银迷宫",
+      "tags": [
+        "东方",
+        "地灵殿",
+        "迷宫"
+      ],
+      "file": "bgm_18_18_3_1_arranged_by_aocha_232af2c2.mp3",
+      "gain": 0.95,
+      "order": 180
+    },
+    {
+      "id": "bgm_19_19_remixed_arranged_by_aocha_c348703b",
+      "title": "少女秘封倶楽部 [remixed]",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "极乐霓虹界",
+      "tags": [
+        "东方",
+        "夜色",
+        "星穹"
+      ],
+      "file": "bgm_19_19_remixed_arranged_by_aocha_c348703b.mp3",
+      "gain": 0.95,
+      "order": 190
+    },
+    {
+      "id": "bgm_20_20_arranged_by_aocha_11c7b89a",
+      "title": "デザイアドリーム",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "绯月魔宴",
+      "tags": [
+        "东方",
+        "夜色"
+      ],
+      "file": "bgm_20_20_arranged_by_aocha_11c7b89a.mp3",
+      "gain": 0.95,
+      "order": 200
+    },
+    {
+      "id": "bgm_21_21_arranged_by_aocha_69ecbd74",
+      "title": "感情の摩天楼",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "极乐霓虹界",
+      "tags": [
+        "东方",
+        "夜色",
+        "星穹"
+      ],
+      "file": "bgm_21_21_arranged_by_aocha_69ecbd74.mp3",
+      "gain": 0.95,
+      "order": 210
+    },
+    {
+      "id": "bgm_22_22_arranged_by_aocha_b237ec2f",
+      "title": "東方妖々夢",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_22_22_arranged_by_aocha_b237ec2f.mp3",
+      "gain": 0.95,
+      "order": 220
+    },
+    {
+      "id": "bgm_23_23_arranged_by_aocha_e17f5d8b",
+      "title": "恋色マスタースパーク",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "千夏学园",
+      "tags": [
+        "东方",
+        "日常"
+      ],
+      "file": "bgm_23_23_arranged_by_aocha_e17f5d8b.mp3",
+      "gain": 0.95,
+      "order": 230
+    },
+    {
+      "id": "bgm_24_24_arranged_by_aocha_a5093059",
+      "title": "キャプテン・ムラサ・ブルース【キャプテン・ムラサ】",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "沧溟珊瑚",
+      "tags": [
+        "东方",
+        "航海"
+      ],
+      "file": "bgm_24_24_arranged_by_aocha_a5093059.mp3",
+      "gain": 0.95,
+      "order": 240
+    },
+    {
+      "id": "bgm_25_25_arranged_by_aocha_7a868cd8",
+      "title": "夜のデンデラ野を逝く",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "绯月魔宴",
+      "tags": [
+        "东方",
+        "夜色"
+      ],
+      "file": "bgm_25_25_arranged_by_aocha_7a868cd8.mp3",
+      "gain": 0.95,
+      "order": 250
+    },
+    {
+      "id": "bgm_26_26_arranged_by_aocha_8d507840",
+      "title": "二色蓮花蝶",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "和风"
+      ],
+      "file": "bgm_26_26_arranged_by_aocha_8d507840.mp3",
+      "gain": 0.95,
+      "order": 260
+    },
+    {
+      "id": "bgm_27_27_arranged_by_aocha_31819fc4",
+      "title": "素敵な墓場で踊りましょ？【素敵な墓場で暮しましょ】",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "绯月魔宴",
+      "tags": [
+        "东方",
+        "夜色"
+      ],
+      "file": "bgm_27_27_arranged_by_aocha_31819fc4.mp3",
+      "gain": 0.95,
+      "order": 270
+    },
+    {
+      "id": "bgm_28_28_arranged_by_aocha_110927c9",
+      "title": "緑のサナトリウム",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "白银迷宫",
+      "tags": [
+        "东方",
+        "地灵殿",
+        "迷宫"
+      ],
+      "file": "bgm_28_28_arranged_by_aocha_110927c9.mp3",
+      "gain": 0.95,
+      "order": 280
+    },
+    {
+      "id": "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f",
+      "title": "P O L A R I Z E D【ハルトマンの妖怪少女 #2】",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "白银迷宫",
+      "tags": [
+        "东方",
+        "地灵殿",
+        "迷宫"
+      ],
+      "file": "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f.mp3",
+      "gain": 0.95,
+      "order": 290
+    },
+    {
+      "id": "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89",
+      "title": "E G O I S T【今宵は飄逸なエゴイスト】",
+      "artist": "东方编曲 · aocha",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "绯想天",
+        "和风"
+      ],
+      "file": "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89.mp3",
+      "gain": 0.95,
+      "order": 300
+    },
+    {
+      "id": "bgm_31_ciela_h_57bcbff1",
+      "title": "過ぎ去りし夏 (逝去的夏天)",
+      "artist": "Ciela",
+      "sourceTag": "精选",
+      "playlist": "custom_cloud",
+      "district": "千夏学园",
+      "tags": [
+        "日常",
+        "钢琴",
+        "学园"
+      ],
+      "file": "bgm_31_ciela_h_57bcbff1.mp3",
+      "gain": 0.95,
+      "order": 310
+    },
+    {
+      "id": "bgm_32_foxtail_grass_studio_h_ddf2e681",
+      "title": "天狗舞踏会",
+      "artist": "Foxtail-Grass Studio",
+      "sourceTag": "东方",
+      "playlist": "touhou",
+      "district": "高天神原",
+      "tags": [
+        "东方",
+        "天狗",
+        "和风"
+      ],
+      "file": "bgm_32_foxtail_grass_studio_h_ddf2e681.mp3",
+      "gain": 0.95,
+      "order": 320
+    },
+    {
+      "id": "bgm_33_plum_automaton_waltz_eg_e934b2b2",
+      "title": "Automaton Waltz",
+      "artist": "Plum",
+      "sourceTag": "精选",
+      "playlist": "custom_cloud",
+      "district": "残页黑森林",
+      "tags": [
+        "华尔兹",
+        "夜色",
+        "童话"
+      ],
+      "file": "bgm_33_plum_automaton_waltz_eg_e934b2b2.mp3",
+      "gain": 0.95,
+      "order": 330
+    }
+  ]
+}
