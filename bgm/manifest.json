@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "playlists": [
     {
       "id": "touhou",
@@ -22,6 +22,346 @@
       "priority": 30
     }
   ],
+  "battlePools": {
+    "normal": [
+      "normal",
+      "normal2",
+      "normal3"
+    ],
+    "elite": [
+      "elite",
+      "elite2",
+      "elite3",
+      "elite4"
+    ],
+    "boss": [
+      "boss",
+      "boss2",
+      "boss3",
+      "boss4",
+      "final"
+    ],
+    "final": [
+      "final"
+    ],
+    "stage": [
+      "stage"
+    ],
+    "encore": [
+      "encore"
+    ]
+  },
+  "battleTracks": {
+    "normal": {
+      "file": "bgm_13_13_arranged_by_aocha_35b72549.mp3",
+      "title": "妖怪の山"
+    },
+    "normal2": {
+      "file": "bgm_32_foxtail_grass_studio_h_ddf2e681.mp3",
+      "title": "天狗舞踏会"
+    },
+    "normal3": {
+      "file": "bgm_16_16_arranged_by_aocha_e6a9d672.mp3",
+      "title": "遠野幻想物語"
+    },
+    "elite": {
+      "file": "bgm_14_14_arranged_by_aocha_bc6da0d5.mp3",
+      "title": "少女さとり"
+    },
+    "elite2": {
+      "file": "bgm_05_05_arranged_by_aocha_8f2e5ddd.mp3",
+      "title": "もうドアには入れない"
+    },
+    "elite3": {
+      "file": "bgm_10_10_arranged_by_aocha_155c4803.mp3",
+      "title": "緑眼のジェラシー"
+    },
+    "elite4": {
+      "file": "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f.mp3",
+      "title": "P O L A R I Z E D【ハルトマンの妖怪少女 #2】"
+    },
+    "boss": {
+      "file": "bgm_21_21_arranged_by_aocha_69ecbd74.mp3",
+      "title": "感情の摩天楼"
+    },
+    "boss2": {
+      "file": "bgm_01_01_arranged_by_aocha_affac9ce.mp3",
+      "title": "秘匿されたフォーシーズンズ"
+    },
+    "boss3": {
+      "file": "bgm_03_03_arranged_by_aocha_35330b41.mp3",
+      "title": "イントゥ・バックドア"
+    },
+    "boss4": {
+      "file": "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89.mp3",
+      "title": "E G O I S T【今宵は飄逸なエゴイスト】"
+    },
+    "final": {
+      "file": "bgm_18_18_3_1_arranged_by_aocha_232af2c2.mp3",
+      "title": "開いた第3の瞳【ハルトマンの妖怪少女 #1】"
+    },
+    "stage": {
+      "file": "bgm_15_15_arranged_by_aocha_38c473b3.mp3",
+      "title": "幽霊楽団"
+    },
+    "encore": {
+      "file": "bgm_23_23_arranged_by_aocha_e17f5d8b.mp3",
+      "title": "恋色マスタースパーク"
+    },
+    "yuai": {
+      "file": "bgm_26_26_arranged_by_aocha_8d507840.mp3",
+      "title": "二色蓮花蝶"
+    }
+  },
+  "characterThemes": [
+    {
+      "id": "lm_reimu",
+      "match": "博丽|霊夢|灵梦|巫女|神社|博麗",
+      "file": "bgm_26_26_arranged_by_aocha_8d507840.mp3",
+      "title": "二色蓮花蝶",
+      "priority": 90
+    },
+    {
+      "id": "lm_marisa",
+      "match": "魔理沙|雾雨|星炮|魔炮|魔女",
+      "file": "bgm_23_23_arranged_by_aocha_e17f5d8b.mp3",
+      "title": "恋色マスタースパーク",
+      "priority": 90
+    },
+    {
+      "id": "lm_koishi_ex",
+      "match": "古明地恋|恋恋|第三只眼|无意识|ハルトマン|潜意识",
+      "file": "bgm_18_18_3_1_arranged_by_aocha_232af2c2.mp3",
+      "title": "開いた第3の瞳【ハルトマンの妖怪少女 #1】",
+      "priority": 95
+    },
+    {
+      "id": "lm_satori",
+      "match": "古明地觉|地灵殿|觉妖怪|读心",
+      "file": "bgm_14_14_arranged_by_aocha_bc6da0d5.mp3",
+      "title": "少女さとり",
+      "priority": 88
+    },
+    {
+      "id": "lm_tengu",
+      "match": "射命丸|天狗|鸦天狗|风神|大天狗|文文",
+      "file": "bgm_32_foxtail_grass_studio_h_ddf2e681.mp3",
+      "title": "天狗舞踏会",
+      "priority": 86
+    },
+    {
+      "id": "lm_prismriver",
+      "match": "幽灵乐团|棱镜|乐团|歌姬|偶像|舞台|演奏家",
+      "file": "bgm_15_15_arranged_by_aocha_38c473b3.mp3",
+      "title": "幽霊楽団",
+      "priority": 84
+    },
+    {
+      "id": "lm_byakuren",
+      "match": "圣白莲|白莲|摩天楼|圣殿|法王|僧侣",
+      "file": "bgm_21_21_arranged_by_aocha_69ecbd74.mp3",
+      "title": "感情の摩天楼",
+      "priority": 86
+    },
+    {
+      "id": "lm_okina",
+      "match": "隐岐奈|后户|四季|门扉|秘神",
+      "file": "bgm_01_01_arranged_by_aocha_affac9ce.mp3",
+      "title": "秘匿されたフォーシーズンズ",
+      "priority": 88
+    },
+    {
+      "id": "lm_egoist",
+      "match": "天人|绯想天|凭依|依神|比那名居|天子",
+      "file": "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89.mp3",
+      "title": "E G O I S T【今宵は飄逸なエゴイスト】",
+      "priority": 86
+    },
+    {
+      "id": "lm_murasa",
+      "match": "村纱|幽灵船|船长|沧溟|海盗|珊瑚舰",
+      "file": "bgm_24_24_arranged_by_aocha_a5093059.mp3",
+      "title": "キャプテン・ムラサ・ブルース【キャプテン・ムラサ】",
+      "priority": 82
+    },
+    {
+      "id": "lm_youmu",
+      "match": "妖梦|白玉楼|冥界|幽冥|剑圣|斩妖",
+      "file": "bgm_22_22_arranged_by_aocha_b237ec2f.mp3",
+      "title": "東方妖々夢",
+      "priority": 82
+    }
+  ],
+  "moodRules": [
+    {
+      "mood": "日常",
+      "label": "日常轻快",
+      "keywords": [
+        "日常",
+        "学园",
+        "清晨",
+        "午后",
+        "集市",
+        "闲聊",
+        "散步",
+        "咖啡",
+        "校园",
+        "平和"
+      ],
+      "trackIds": [
+        "bgm_02_02_arranged_by_aocha_b148f458",
+        "bgm_04_04_arranged_by_aocha_aea7f3c4",
+        "bgm_08_08_arranged_by_aocha_5660a761",
+        "bgm_09_09_arranged_by_aocha_dde8e63a",
+        "bgm_11_11_arranged_by_aocha_f22336e5",
+        "bgm_12_12_arranged_by_aocha_044a4e7c",
+        "bgm_15_15_arranged_by_aocha_38c473b3",
+        "bgm_17_17_arranged_by_aocha_a905e577",
+        "bgm_23_23_arranged_by_aocha_e17f5d8b",
+        "bgm_24_24_arranged_by_aocha_a5093059",
+        "bgm_27_27_arranged_by_aocha_31819fc4",
+        "bgm_31_ciela_h_57bcbff1",
+        "bgm_32_foxtail_grass_studio_h_ddf2e681"
+      ]
+    },
+    {
+      "mood": "亲密",
+      "label": "温柔亲密",
+      "keywords": [
+        "亲密",
+        "牵手",
+        "拥抱",
+        "告白",
+        "依偎",
+        "耳语",
+        "约会",
+        "温柔",
+        "心跳",
+        "月下",
+        "独处",
+        "吻"
+      ],
+      "trackIds": [
+        "bgm_04_04_arranged_by_aocha_aea7f3c4",
+        "bgm_11_11_arranged_by_aocha_f22336e5",
+        "bgm_12_12_arranged_by_aocha_044a4e7c",
+        "bgm_31_ciela_h_57bcbff1"
+      ]
+    },
+    {
+      "mood": "悬疑",
+      "label": "悬疑潜行",
+      "keywords": [
+        "悬疑",
+        "诡异",
+        "迷雾",
+        "调查",
+        "潜行",
+        "阴谋",
+        "暗影",
+        "密室",
+        "未知",
+        "异变",
+        "窥视",
+        "低语"
+      ],
+      "trackIds": [
+        "bgm_01_01_arranged_by_aocha_affac9ce",
+        "bgm_03_03_arranged_by_aocha_35330b41",
+        "bgm_05_05_arranged_by_aocha_8f2e5ddd",
+        "bgm_06_06_arranged_by_aocha_700c734b",
+        "bgm_07_07_arranged_by_aocha_e1472340",
+        "bgm_10_10_arranged_by_aocha_155c4803",
+        "bgm_13_13_arranged_by_aocha_35b72549",
+        "bgm_14_14_arranged_by_aocha_bc6da0d5",
+        "bgm_16_16_arranged_by_aocha_e6a9d672",
+        "bgm_18_18_3_1_arranged_by_aocha_232af2c2",
+        "bgm_19_19_remixed_arranged_by_aocha_c348703b",
+        "bgm_20_20_arranged_by_aocha_11c7b89a",
+        "bgm_21_21_arranged_by_aocha_69ecbd74",
+        "bgm_22_22_arranged_by_aocha_b237ec2f",
+        "bgm_25_25_arranged_by_aocha_7a868cd8",
+        "bgm_26_26_arranged_by_aocha_8d507840",
+        "bgm_28_28_arranged_by_aocha_110927c9",
+        "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f",
+        "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89",
+        "bgm_33_plum_automaton_waltz_eg_e934b2b2"
+      ]
+    },
+    {
+      "mood": "悲壮",
+      "label": "悲壮肃穆",
+      "keywords": [
+        "悲壮",
+        "牺牲",
+        "告别",
+        "废墟",
+        "决意",
+        "泪",
+        "终焉",
+        "挽歌",
+        "宿命",
+        "肃穆",
+        "哀伤",
+        "陨落"
+      ],
+      "trackIds": [
+        "bgm_01_01_arranged_by_aocha_affac9ce",
+        "bgm_03_03_arranged_by_aocha_35330b41",
+        "bgm_06_06_arranged_by_aocha_700c734b",
+        "bgm_13_13_arranged_by_aocha_35b72549",
+        "bgm_16_16_arranged_by_aocha_e6a9d672",
+        "bgm_18_18_3_1_arranged_by_aocha_232af2c2",
+        "bgm_20_20_arranged_by_aocha_11c7b89a",
+        "bgm_21_21_arranged_by_aocha_69ecbd74",
+        "bgm_22_22_arranged_by_aocha_b237ec2f",
+        "bgm_26_26_arranged_by_aocha_8d507840",
+        "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f",
+        "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89"
+      ]
+    },
+    {
+      "mood": "祭典",
+      "label": "祭典狂欢",
+      "keywords": [
+        "祭典",
+        "庆典",
+        "花火",
+        "烟花",
+        "舞台",
+        "狂欢",
+        "舞会",
+        "夜市",
+        "欢呼",
+        "派对",
+        "演出"
+      ],
+      "trackIds": [
+        "bgm_02_02_arranged_by_aocha_b148f458",
+        "bgm_08_08_arranged_by_aocha_5660a761",
+        "bgm_09_09_arranged_by_aocha_dde8e63a",
+        "bgm_15_15_arranged_by_aocha_38c473b3",
+        "bgm_17_17_arranged_by_aocha_a905e577",
+        "bgm_23_23_arranged_by_aocha_e17f5d8b",
+        "bgm_24_24_arranged_by_aocha_a5093059",
+        "bgm_27_27_arranged_by_aocha_31819fc4",
+        "bgm_32_foxtail_grass_studio_h_ddf2e681"
+      ]
+    }
+  ],
+  "ambiencePresets": {
+    "高天神原": "shrine",
+    "千夏学园": "campus",
+    "残页黑森林": "forest",
+    "极乐霓虹界": "neon",
+    "沧溟珊瑚": "ocean",
+    "白银迷宫": "cavern",
+    "绯月魔宴": "nocturne",
+    "岁时画境": "bamboo",
+    "巨神汤屋": "onsen",
+    "黄金蜃楼": "desert",
+    "地心琥珀": "amber"
+  },
   "tracks": [
     {
       "id": "bgm_01_01_arranged_by_aocha_affac9ce",
@@ -33,6 +373,10 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "悲壮",
+        "悬疑"
       ],
       "file": "bgm_01_01_arranged_by_aocha_affac9ce.mp3",
       "gain": 0.95,
@@ -49,6 +393,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "祭典",
+        "日常"
+      ],
       "file": "bgm_02_02_arranged_by_aocha_b148f458.mp3",
       "gain": 0.95,
       "order": 20
@@ -63,6 +411,10 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "悲壮",
+        "悬疑"
       ],
       "file": "bgm_03_03_arranged_by_aocha_35330b41.mp3",
       "gain": 0.95,
@@ -79,6 +431,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "亲密",
+        "日常"
+      ],
       "file": "bgm_04_04_arranged_by_aocha_aea7f3c4.mp3",
       "gain": 0.95,
       "order": 40
@@ -93,6 +449,9 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "悬疑"
       ],
       "file": "bgm_05_05_arranged_by_aocha_8f2e5ddd.mp3",
       "gain": 0.95,
@@ -109,6 +468,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_06_06_arranged_by_aocha_700c734b.mp3",
       "gain": 0.95,
       "order": 60
@@ -123,6 +486,9 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "悬疑"
       ],
       "file": "bgm_07_07_arranged_by_aocha_e1472340.mp3",
       "gain": 0.95,
@@ -139,6 +505,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "日常",
+        "祭典"
+      ],
       "file": "bgm_08_08_arranged_by_aocha_5660a761.mp3",
       "gain": 0.95,
       "order": 80
@@ -153,6 +523,10 @@
       "tags": [
         "东方",
         "日常"
+      ],
+      "moods": [
+        "日常",
+        "祭典"
       ],
       "file": "bgm_09_09_arranged_by_aocha_dde8e63a.mp3",
       "gain": 0.95,
@@ -170,6 +544,9 @@
         "地灵殿",
         "迷宫"
       ],
+      "moods": [
+        "悬疑"
+      ],
       "file": "bgm_10_10_arranged_by_aocha_155c4803.mp3",
       "gain": 0.95,
       "order": 100
@@ -185,6 +562,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "亲密",
+        "日常"
+      ],
       "file": "bgm_11_11_arranged_by_aocha_f22336e5.mp3",
       "gain": 0.95,
       "order": 110
@@ -199,6 +580,10 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "亲密",
+        "日常"
       ],
       "file": "bgm_12_12_arranged_by_aocha_044a4e7c.mp3",
       "gain": 0.95,
@@ -216,6 +601,10 @@
         "天狗",
         "和风"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_13_13_arranged_by_aocha_35b72549.mp3",
       "gain": 0.95,
       "order": 130
@@ -232,6 +621,9 @@
         "地灵殿",
         "迷宫"
       ],
+      "moods": [
+        "悬疑"
+      ],
       "file": "bgm_14_14_arranged_by_aocha_bc6da0d5.mp3",
       "gain": 0.95,
       "order": 140
@@ -246,6 +638,10 @@
       "tags": [
         "东方",
         "夜色"
+      ],
+      "moods": [
+        "祭典",
+        "日常"
       ],
       "file": "bgm_15_15_arranged_by_aocha_38c473b3.mp3",
       "gain": 0.95,
@@ -262,6 +658,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_16_16_arranged_by_aocha_e6a9d672.mp3",
       "gain": 0.95,
       "order": 160
@@ -276,6 +676,10 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "日常",
+        "祭典"
       ],
       "file": "bgm_17_17_arranged_by_aocha_a905e577.mp3",
       "gain": 0.95,
@@ -293,6 +697,10 @@
         "地灵殿",
         "迷宫"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_18_18_3_1_arranged_by_aocha_232af2c2.mp3",
       "gain": 0.95,
       "order": 180
@@ -309,6 +717,9 @@
         "夜色",
         "星穹"
       ],
+      "moods": [
+        "悬疑"
+      ],
       "file": "bgm_19_19_remixed_arranged_by_aocha_c348703b.mp3",
       "gain": 0.95,
       "order": 190
@@ -323,6 +734,10 @@
       "tags": [
         "东方",
         "夜色"
+      ],
+      "moods": [
+        "悲壮",
+        "悬疑"
       ],
       "file": "bgm_20_20_arranged_by_aocha_11c7b89a.mp3",
       "gain": 0.95,
@@ -340,6 +755,10 @@
         "夜色",
         "星穹"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_21_21_arranged_by_aocha_69ecbd74.mp3",
       "gain": 0.95,
       "order": 210
@@ -354,6 +773,10 @@
       "tags": [
         "东方",
         "和风"
+      ],
+      "moods": [
+        "悲壮",
+        "悬疑"
       ],
       "file": "bgm_22_22_arranged_by_aocha_b237ec2f.mp3",
       "gain": 0.95,
@@ -370,6 +793,10 @@
         "东方",
         "日常"
       ],
+      "moods": [
+        "日常",
+        "祭典"
+      ],
       "file": "bgm_23_23_arranged_by_aocha_e17f5d8b.mp3",
       "gain": 0.95,
       "order": 230
@@ -384,6 +811,10 @@
       "tags": [
         "东方",
         "航海"
+      ],
+      "moods": [
+        "祭典",
+        "日常"
       ],
       "file": "bgm_24_24_arranged_by_aocha_a5093059.mp3",
       "gain": 0.95,
@@ -400,6 +831,9 @@
         "东方",
         "夜色"
       ],
+      "moods": [
+        "悬疑"
+      ],
       "file": "bgm_25_25_arranged_by_aocha_7a868cd8.mp3",
       "gain": 0.95,
       "order": 250
@@ -415,6 +849,10 @@
         "东方",
         "和风"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_26_26_arranged_by_aocha_8d507840.mp3",
       "gain": 0.95,
       "order": 260
@@ -429,6 +867,10 @@
       "tags": [
         "东方",
         "夜色"
+      ],
+      "moods": [
+        "祭典",
+        "日常"
       ],
       "file": "bgm_27_27_arranged_by_aocha_31819fc4.mp3",
       "gain": 0.95,
@@ -446,6 +888,9 @@
         "地灵殿",
         "迷宫"
       ],
+      "moods": [
+        "悬疑"
+      ],
       "file": "bgm_28_28_arranged_by_aocha_110927c9.mp3",
       "gain": 0.95,
       "order": 280
@@ -461,6 +906,10 @@
         "东方",
         "地灵殿",
         "迷宫"
+      ],
+      "moods": [
+        "悲壮",
+        "悬疑"
       ],
       "file": "bgm_29_29_p_o_l_a_r_i_z_e_d_2_arran_8b97424f.mp3",
       "gain": 0.95,
@@ -478,6 +927,10 @@
         "绯想天",
         "和风"
       ],
+      "moods": [
+        "悲壮",
+        "悬疑"
+      ],
       "file": "bgm_30_30_e_g_o_i_s_t_arranged_by_a_da05da89.mp3",
       "gain": 0.95,
       "order": 300
@@ -493,6 +946,10 @@
         "日常",
         "钢琴",
         "学园"
+      ],
+      "moods": [
+        "亲密",
+        "日常"
       ],
       "file": "bgm_31_ciela_h_57bcbff1.mp3",
       "gain": 0.95,
@@ -510,6 +967,10 @@
         "天狗",
         "和风"
       ],
+      "moods": [
+        "祭典",
+        "日常"
+      ],
       "file": "bgm_32_foxtail_grass_studio_h_ddf2e681.mp3",
       "gain": 0.95,
       "order": 320
@@ -525,6 +986,9 @@
         "华尔兹",
         "夜色",
         "童话"
+      ],
+      "moods": [
+        "悬疑"
       ],
       "file": "bgm_33_plum_automaton_waltz_eg_e934b2b2.mp3",
       "gain": 0.95,
